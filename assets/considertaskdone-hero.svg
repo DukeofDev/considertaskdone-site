@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="440" viewBox="0 0 760 440" fill="none" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">ConsiderTaskDone — voice to Google Sheets</title>
+  <desc id="hero-desc">A tilted dark smartphone showing a mint checkmark, voice waveform and microphone, with an arrow pointing to a Google Sheets document.</desc>
+  <defs>
+    <linearGradient id="ctd-ribbon" x1="30" y1="350" x2="690" y2="90" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#45E8A4" stop-opacity="0"/><stop offset=".32" stop-color="#19A66D" stop-opacity=".14"/><stop offset=".58" stop-color="#38E99C" stop-opacity=".7"/><stop offset=".78" stop-color="#0E8252" stop-opacity=".25"/><stop offset="1" stop-color="#35D990" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ctd-ribbon-line" x1="0" y1="380" x2="760" y2="90" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7FE4B3" stop-opacity="0"/><stop offset=".47" stop-color="#7FE4B3" stop-opacity=".18"/><stop offset=".66" stop-color="#7FE4B3" stop-opacity=".95"/><stop offset="1" stop-color="#7FE4B3" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="ctd-halo"><stop stop-color="#25DD91" stop-opacity=".27"/><stop offset=".55" stop-color="#0F9E68" stop-opacity=".13"/><stop offset="1" stop-color="#0F9E68" stop-opacity="0"/></radialGradient>
+    <linearGradient id="ctd-frame" x1="0" y1="0" x2="210" y2="370" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E0E7E6"/><stop offset=".18" stop-color="#8C9698"/><stop offset=".36" stop-color="#343E44"/><stop offset=".6" stop-color="#849094"/><stop offset=".8" stop-color="#323B40"/><stop offset="1" stop-color="#B2BEBD"/>
+    </linearGradient>
+    <linearGradient id="ctd-screen" x1="20" y1="10" x2="200" y2="365" gradientUnits="userSpaceOnUse"><stop stop-color="#182127"/><stop offset=".48" stop-color="#10171B"/><stop offset="1" stop-color="#0A1013"/></linearGradient>
+    <linearGradient id="ctd-mint" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8DF7CB"/><stop offset="1" stop-color="#43E6A5"/></linearGradient>
+    <linearGradient id="ctd-sheet" x1="0" y1="0" x2="120" y2="150" gradientUnits="userSpaceOnUse"><stop stop-color="#17BF72"/><stop offset="1" stop-color="#078B4C"/></linearGradient>
+    <radialGradient id="ctd-shadow"><stop stop-color="#000" stop-opacity=".55"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+    <linearGradient id="ctd-wave" x1="30" y1="0" x2="180" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#7FE4B3"/><stop offset=".52" stop-color="#7FE4B3"/><stop offset="1" stop-color="#7FE4B3" stop-opacity=".12"/></linearGradient>
+  </defs>
+  <!-- Atmospheric layers; no opaque page background. -->
+  <g id="ribbon">
+    <ellipse cx="365" cy="212" rx="320" ry="210" fill="url(#ctd-halo)"/>
+    <path d="M0 303 C100 397 213 373 309 235 C382 128 423 46 516 76 C603 103 651 35 760 102 L760 141 C657 75 595 163 504 130 C420 99 395 191 320 280 C208 414 95 420 0 330Z" fill="url(#ctd-ribbon)"/>
+    <path d="M0 303 C100 397 213 373 309 235 C382 128 423 46 516 76 C603 103 651 35 760 102" stroke="url(#ctd-ribbon-line)" stroke-width="1.7"/>
+    <path d="M0 338 C104 433 231 387 328 274 C401 188 442 98 516 137 C613 185 662 77 760 140" stroke="url(#ctd-ribbon-line)" stroke-width=".8" opacity=".45"/>
+  </g>
+  <ellipse cx="409" cy="411" rx="175" ry="24" fill="url(#ctd-shadow)"/>
+  <!-- Smartphone, tilted as in the approved hero. -->
+  <g id="phone" transform="translate(291 30) rotate(10 105 185)">
+    <rect x="5" y="5" width="210" height="378" rx="35" fill="#000" opacity=".38"/>
+    <rect x="-2" y="70" width="4" height="24" rx="2" fill="#828F91"/>
+    <rect x="-2" y="107" width="4" height="39" rx="2" fill="#828F91"/>
+    <rect x="208" y="100" width="4" height="48" rx="2" fill="#828F91"/>
+    <rect x="0" y="0" width="210" height="370" rx="33" fill="url(#ctd-frame)"/>
+    <rect x="3" y="3" width="204" height="364" rx="30" fill="#090D10" stroke="#12191D" stroke-width="1.2"/>
+    <rect x="8" y="8" width="194" height="354" rx="26" fill="url(#ctd-screen)" stroke="#53615F" stroke-opacity=".35"/>
+    <path d="M63 9H147V15C147 23 141 29 133 29H77C69 29 63 23 63 15V9Z" fill="#080C0F"/>
+    <rect x="89" y="15" width="26" height="3" rx="1.5" fill="#293237"/><circle cx="124" cy="16.5" r="2.3" fill="#25383D"/>
+    <g id="brand-mark" transform="translate(54 62) scale(0.1992)">
+    <rect width="512" height="512" rx="100" fill="#27272B"/>
+    <g fill="#7DE7B2">
+      <path fill-rule="evenodd" d="M 256,76 A 180,180 0 1 1 188.57,422.89 Q 183,421 177,423 L 137,437 Q 130,439 132,432 L 139,400 Q 140,396 138,392.0 A 180,180 0 0 1 256,76 Z M 256,105 A 151,151 0 1 0 256,407 A 151,151 0 1 0 256,105 Z"/>
+      <circle cx="256" cy="256" r="127" fill="none" stroke="#7DE7B2" stroke-width="13"/>
+      <path d="M 122 244 L 240 332 L 390 170" fill="none" stroke="#111111" stroke-width="82" stroke-linecap="butt" stroke-linejoin="miter"/>
+      <path d="M 122 244 L 240 332 L 390 170" fill="none" stroke="#7DE7B2" stroke-width="58" stroke-linecap="butt" stroke-linejoin="miter"/>
+    </g>
+  </g>
+    <g id="waveform" stroke="url(#ctd-wave)" stroke-width="4.4" stroke-linecap="round">
+      <path d="M30 209v4 M40 208v6 M50 201v20 M60 194v34 M70 204v14 M80 187v48 M90 199v24 M100 192v38 M110 205v12 M120 200v22 M130 190v42 M140 203v16 M150 198v26 M160 207v8 M170 205v12 M180 209v4"/>
+    </g>
+    <g id="microphone-button" transform="translate(105 286)">
+      <circle r="37" fill="#1AD884" opacity=".08"/><circle r="32" fill="url(#ctd-mint)"/>
+      <rect x="-6" y="-16" width="12" height="22" rx="6" fill="#101419"/>
+      <path d="M-12 -2V1a12 12 0 0 0 24 0v-3M0 13v7M-7 20H7" stroke="#101419" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <rect x="72" y="346" width="66" height="4" rx="2" fill="#C4D2D0" opacity=".55"/>
+  </g>
+  <!-- Google Sheets document: vector representation, not a live integration. -->
+  <g id="sheets-document" transform="translate(563 132) rotate(10 60 75)">
+    <path d="M7 5H80L125 50V147Q125 157 115 157H7Q-3 157-3 147V15Q-3 5 7 5Z" fill="#000" opacity=".22"/>
+    <path d="M10 0H78L120 42V140Q120 150 110 150H10Q0 150 0 140V10Q0 0 10 0Z" fill="url(#ctd-sheet)"/>
+    <path d="M78 0V32Q78 42 88 42H120Z" fill="#80E6B4"/>
+    <path d="M88 42H120V68Z" fill="#006E3C" opacity=".28"/>
+    <g stroke="#E0FFEF" stroke-width="6" stroke-linejoin="round" fill="none">
+      <rect x="25" y="57" width="70" height="60" rx="1.5"/>
+      <path d="M25 77H95M25 97H95M52 57V117"/>
+    </g>
+  </g>
+  <g id="transfer-arrow" stroke="#7FE4B3" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M523 333C551 356 589 350 616 312"/>
+    <path d="M600 317L619 308L624 329"/>
+  </g>
+  <g id="voice-rays" stroke="#7FE4B3" stroke-width="6" stroke-linecap="round">
+    <path d="M543 65L556 45M553 83L579 69M558 101L579 102"/>
+  </g>
+</svg>

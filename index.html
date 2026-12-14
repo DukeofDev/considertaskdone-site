@@ -168,6 +168,12 @@
   @media (prefers-reduced-motion: reduce) {
     * { transition: none !important; }
   }
+
+.shots{display:flex;gap:16px;overflow-x:auto;padding:6px 2px 14px;scroll-snap-type:x mandatory}
+.shots figure{flex:0 0 auto;width:228px;scroll-snap-align:start}
+.shots img{width:100%;height:auto;border-radius:18px;border:1px solid #33363b;display:block}
+.shots figcaption{margin-top:8px;font-size:.92rem;color:var(--muted);text-align:center}
+@media (min-width:900px){.shots{flex-wrap:wrap;overflow:visible}.shots figure{width:calc(20% - 13px)}}
 </style>
 <script>
   (function () {
@@ -242,6 +248,21 @@
     </div>
   </section>
 
+  <section id="showcase" aria-labelledby="titre-showcase">
+   <h2 id="titre-showcase"><span lang-en>See it in action</span><span lang-fr>Voyez-la en action</span></h2>
+   <div class="shots">
+<figure lang-en><img src="assets/shot-1-accueil-tableaux-en.png" alt="ConsiderTaskDone home: boards Family, Work and Cabin with colour dots, week strip and today’s tasks" loading="lazy" width="1080" height="1920"><figcaption>All your boards, one home screen</figcaption></figure>
+<figure lang-fr><img src="assets/shot-1-accueil-tableaux-fr.png" alt="Accueil ConsiderTaskDone : tableaux Famille, Travail et Chalet avec pastilles de couleur, semaine et tâches du jour" loading="lazy" width="1080" height="1920"><figcaption>Tous vos tableaux, un seul accueil</figcaption></figure>
+<figure lang-en><img src="assets/shot-2-dictee-en.png" alt="Dictating a task: the app shows what it understood — title, due date and priority — analyzed on the device" loading="lazy" width="1080" height="1920"><figcaption>Say it — the fields fill themselves</figcaption></figure>
+<figure lang-fr><img src="assets/shot-2-dictee-fr.png" alt="Dictée d’une tâche : l’appli montre ce qu’elle a compris — titre, échéance et priorité — analysé sur l’appareil" loading="lazy" width="1080" height="1920"><figcaption>Dictez — les champs se remplissent</figcaption></figure>
+<figure lang-en><img src="assets/shot-3-semaine-couleurs-en.png" alt="Week view with events colour-coded by board" loading="lazy" width="1080" height="1920"><figcaption>Your week, colour-coded by board</figcaption></figure>
+<figure lang-fr><img src="assets/shot-3-semaine-couleurs-fr.png" alt="Vue semaine avec les événements colorés par tableau" loading="lazy" width="1080" height="1920"><figcaption>Votre semaine, en couleurs par tableau</figcaption></figure>
+<figure lang-en><img src="assets/shot-5b-glisser-pendant-en.png" alt="Dragging a task to reschedule it" loading="lazy" width="1080" height="1920"><figcaption>Drag a task to another day</figcaption></figure>
+<figure lang-fr><img src="assets/shot-5b-glisser-pendant-fr.png" alt="Glisser-déposer d’une tâche pour la déplacer" loading="lazy" width="1080" height="1920"><figcaption>Glissez une tâche vers un autre jour</figcaption></figure>
+<figure lang-en><img src="assets/shot-6-membres-partage-en.png" alt="Members and sharing screen of a board" loading="lazy" width="1080" height="1920"><figcaption>Share a board with your people</figcaption></figure>
+<figure lang-fr><img src="assets/shot-6-membres-partage-fr.png" alt="Écran des membres et du partage d’un tableau" loading="lazy" width="1080" height="1920"><figcaption>Partagez un tableau avec vos proches</figcaption></figure>
+   </div>
+  </section>
   <section id="android" aria-labelledby="titre-comparatif">
     <h2 id="titre-comparatif" lang-en>Web or Android?</h2>
     <h2 lang-fr>Web ou Android ?</h2>

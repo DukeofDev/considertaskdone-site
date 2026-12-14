@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog — ConsiderTaskDone | Sharing the mental load, family tasks, Google tools</title>
+<meta name="description" content="Ideas and guides on sharing household tasks, splitting the mental load, family organization and using Google Sheets, Drive and Calendar as a simple task system. Blogue ConsiderTaskDone : charge mentale, tâches familiales, outils Google.">
+<style>
+  :root{ --bg:#141518; --surface:#1C1F22; --card:#222428; --primary:#7FE4B3; --text:#F5F5F5; --muted:#B9BDC4; }
+  *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.6}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 18px 56px}
+  header{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+  .brand{font-weight:700;color:var(--text);text-decoration:none} .brand span{color:var(--primary)}
+  nav{display:flex;gap:18px} nav a{color:var(--text);text-decoration:none;opacity:.85;font-size:.95rem} nav a:hover{opacity:1;text-decoration:underline}
+  .lang button{background:var(--surface);color:var(--text);border:1px solid #33373c;border-radius:999px;padding:6px 14px;cursor:pointer;font-size:.9rem}
+  .lang button.active{background:var(--primary);color:#10241a;border-color:var(--primary);font-weight:700}
+  h1{font-size:1.9rem;line-height:1.25;margin:26px 0 10px} h2{font-size:1.3rem;margin:30px 0 8px}
+  p, li{color:var(--muted)} p strong, li strong{color:var(--text)}
+  .meta{color:var(--muted);font-size:.9rem;margin-bottom:8px}
+  .card{background:var(--card);border-radius:16px;padding:20px;margin:16px 0;display:block;text-decoration:none}
+  .card h2{margin-top:0;color:var(--text)} .card p{margin-bottom:0}
+  .cta{background:var(--surface);border-left:4px solid var(--primary);border-radius:8px;padding:14px 18px;margin:30px 0}
+  .btn{display:inline-block;background:var(--primary);color:#10241a;font-weight:700;text-decoration:none;padding:11px 18px;border-radius:12px;margin-top:8px}
+  footer{margin-top:44px;color:var(--muted);font-size:.9rem}
+  a{color:var(--primary)} [hidden]{display:none !important}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="/">Consider<span>Task</span>Done</a>
+    <nav><a href="/"><span data-en>Home</span><span data-fr>Accueil</span></a><a href="/blog/"><span data-en>Blog</span><span data-fr>Blogue</span></a><a href="/ClosedTest/"><span data-en>Become a tester</span><span data-fr>Devenir testeur</span></a></nav>
+    <div class="lang"><button id="btn-en" type="button">EN</button> <button id="btn-fr" type="button">FR</button></div>
+  </header>
+  <main>
+    <h1><span data-en>The ConsiderTaskDone blog</span><span data-fr>Le blogue ConsiderTaskDone</span></h1>
+    <p><span data-en>Practical guides on the unglamorous work of running a household together — without the nagging, the forgotten chores or the subscription.</span><span data-fr>Des guides pratiques sur le travail invisible de faire tourner une maison à plusieurs — sans harcèlement, sans corvées oubliées et sans abonnement.</span></p>
+
+    <a class="card" href="/blog/charge-mentale/">
+      <h2><span data-en>Sharing the mental load: a chore system that ends the nagging</span><span data-fr>Répartir la charge mentale : le système de tâches qui met fin aux rappels</span></h2>
+      <p><span data-en>One person remembers everything; the other gets reminded. Here's how a shared board moves the remembering out of someone's head — and out of the relationship.</span><span data-fr>Une personne se souvient de tout ; l'autre se fait rappeler. Voici comment un tableau partagé sort la mémoire de la tête de quelqu'un — et de la relation.</span></p>
+    </a>
+
+    <a class="card" href="/blog/outils-google/">
+      <h2><span data-en>You already have a task manager — it's called Google. You're just using it the hard way.</span><span data-fr>Vous avez déjà un gestionnaire de tâches : il s'appelle Google. Vous l'utilisez juste de la manière compliquée.</span></h2>
+      <p><span data-en>The shared spreadsheet, the endless chat thread, the calendar crammed with chores: the tools are fine, the layer is missing. What changes when your Sheets get a voice, reminders and a memory.</span><span data-fr>La feuille partagée, le fil de messages sans fin, l'agenda bourré de corvées : les outils sont bons, c'est la couche au-dessus qui manque. Ce qui change quand vos feuilles Google gagnent une voix, des rappels et une mémoire.</span></p>
+    </a>
+  </main>
+  <footer><span data-en>Made in Québec, Canada · </span><span data-fr>Conçu au Québec, Canada · </span><a href="mailto:considertaskdone@gmail.com">considertaskdone@gmail.com</a></footer>
+</div>
+<script>
+  function setLang(l){
+    document.querySelectorAll("[data-en]").forEach(function(e){ e.hidden = (l!=="en"); });
+    document.querySelectorAll("[data-fr]").forEach(function(e){ e.hidden = (l!=="fr"); });
+    document.getElementById("btn-en").classList.toggle("active", l==="en");
+    document.getElementById("btn-fr").classList.toggle("active", l==="fr");
+    document.documentElement.lang = l;
+    try{ localStorage.setItem("ctd-lang", l); }catch(e){}
+  }
+  var saved=null; try{ saved=localStorage.getItem("ctd-lang"); }catch(e){}
+  setLang(saved || ((navigator.language||"en").toLowerCase().indexOf("fr")===0 ? "fr" : "en"));
+  document.getElementById("btn-en").addEventListener("click", function(){ setLang("en"); });
+  document.getElementById("btn-fr").addEventListener("click", function(){ setLang("fr"); });
+</script>
+</body>
+</html>

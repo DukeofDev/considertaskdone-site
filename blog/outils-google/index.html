@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>You already have a task manager — it's called Google — ConsiderTaskDone</title>
+<meta name="description" content="Shared spreadsheets, endless chat threads, a calendar crammed with chores: Google Sheets, Drive and Calendar are good tools used the hard way. What a thin layer on top changes. Vos outils Google comme gestionnaire de tâches, enfin bien utilisés.">
+<style>
+  :root{ --bg:#141518; --surface:#1C1F22; --card:#222428; --primary:#7FE4B3; --text:#F5F5F5; --muted:#B9BDC4; }
+  *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.6}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 18px 56px}
+  header{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+  .brand{font-weight:700;color:var(--text);text-decoration:none} .brand span{color:var(--primary)}
+  nav{display:flex;gap:18px} nav a{color:var(--text);text-decoration:none;opacity:.85;font-size:.95rem} nav a:hover{opacity:1;text-decoration:underline}
+  .lang button{background:var(--surface);color:var(--text);border:1px solid #33373c;border-radius:999px;padding:6px 14px;cursor:pointer;font-size:.9rem}
+  .lang button.active{background:var(--primary);color:#10241a;border-color:var(--primary);font-weight:700}
+  h1{font-size:1.9rem;line-height:1.25;margin:26px 0 10px} h2{font-size:1.3rem;margin:30px 0 8px}
+  p, li{color:var(--muted)} p strong, li strong{color:var(--text)}
+  .meta{color:var(--muted);font-size:.9rem;margin-bottom:8px}
+  .card{background:var(--card);border-radius:16px;padding:20px;margin:16px 0;display:block;text-decoration:none}
+  .card h2{margin-top:0;color:var(--text)} .card p{margin-bottom:0}
+  .cta{background:var(--surface);border-left:4px solid var(--primary);border-radius:8px;padding:14px 18px;margin:30px 0}
+  .btn{display:inline-block;background:var(--primary);color:#10241a;font-weight:700;text-decoration:none;padding:11px 18px;border-radius:12px;margin-top:8px}
+  footer{margin-top:44px;color:var(--muted);font-size:.9rem}
+  a{color:var(--primary)} [hidden]{display:none !important}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"You already have a task manager — it's called Google. You're just using it the hard way.","author":{"@type":"Organization","name":"ConsiderTaskDone"},"datePublished":"2026-12-14","inLanguage":["en","fr"]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="/">Consider<span>Task</span>Done</a>
+    <nav><a href="/"><span data-en>Home</span><span data-fr>Accueil</span></a><a href="/blog/"><span data-en>Blog</span><span data-fr>Blogue</span></a><a href="/ClosedTest/"><span data-en>Become a tester</span><span data-fr>Devenir testeur</span></a></nav>
+    <div class="lang"><button id="btn-en" type="button">EN</button> <button id="btn-fr" type="button">FR</button></div>
+  </header>
+  <main>
+  <article data-en>
+    <h1>You already have a task manager — it's called Google. You're just using it the hard way.</h1>
+    <p class="meta">December 14, 2026 · Tools &amp; method</p>
+    <p>Almost every household has tried to organize itself with the Google tools already on their phones. It usually looks like one of these:</p>
+    <ul>
+      <li><strong>The shared spreadsheet</strong> — a brave grid of chores that nobody opens, because a spreadsheet can't remind anyone of anything.</li>
+      <li><strong>The chat thread</strong> — tasks sent by message, buried under 200 other messages by Friday. ("I told you on Tuesday!" — yes, somewhere above the grocery photos.)</li>
+      <li><strong>The calendar stuffed with chores</strong> — "Take out the bins" as a fake meeting, until the calendar is so noisy that real appointments drown in it.</li>
+      <li><strong>The shared note</strong> — a list that grows at the bottom, with no dates, no owners and no done state.</li>
+    </ul>
+    <h2>The tools aren't the problem. The missing layer is.</h2>
+    <p>Sheets, Drive and Calendar are excellent at what they do: <strong>storing, sharing and scheduling</strong>. What's missing is the thin layer in front of them — the part that captures a task in five seconds, understands "Thursday, high priority, for Alex", puts it in front of the right person at the right time, and marks the routine to rebuild itself next week.</p>
+    <p>Without that layer, the human becomes the layer. Someone has to type into the grid, patrol the thread, and remember to check the note. That's not a tool problem; it's an interface problem.</p>
+    <h2>Keep the tools. Add the layer.</h2>
+    <p>That's the bet behind <strong>ConsiderTaskDone</strong>. Your tasks stay exactly where they already are — <strong>in your own Google Sheets, in your own Drive</strong>, shared with the same people, under the same Google account. On top of that:</p>
+    <ul>
+      <li><strong>Voice capture</strong> — dictate the task; the date, priority, category and person are parsed for you, on the device.</li>
+      <li><strong>Reminders that use your calendar properly</strong> — tasks mirror into Google Calendar as a real agenda, not as fake meetings scattered everywhere.</li>
+      <li><strong>A widget and notifications on Android</strong> — the list comes to you; you don't have to remember to open a spreadsheet.</li>
+      <li><strong>No new account, no new ecosystem</strong> — if you ever stop using the app, your Sheets are still yours, readable as-is.</li>
+    </ul>
+    <p>The result is a task system with a property no subscription app can match: <strong>your data was never on our servers in the first place</strong>. There are no servers. There's your Drive, and a layer that finally makes it pleasant to use.</p>
+    <div class="cta"><p>Free on the web, one-time unlock on Android — no subscription, no ads, no trackers. Designed in Québec, Canada.</p>
+    <a class="btn" href="https://app.considertaskdone.com">Try the free web app</a> <a class="btn" href="/ClosedTest/">Become an Android tester</a></div>
+  </article>
+  <article data-fr>
+    <h1>Vous avez déjà un gestionnaire de tâches : il s'appelle Google. Vous l'utilisez juste de la manière compliquée.</h1>
+    <p class="meta">14 décembre 2026 · Outils et méthode</p>
+    <p>Presque tous les foyers ont essayé de s'organiser avec les outils Google déjà sur leurs téléphones. Ça ressemble habituellement à l'un de ces scénarios :</p>
+    <ul>
+      <li><strong>La feuille de calcul partagée</strong> — une belle grille de corvées que personne n'ouvre, parce qu'une feuille de calcul ne peut rappeler rien à personne.</li>
+      <li><strong>Le fil de messages</strong> — des tâches envoyées par texto, enterrées sous 200 autres messages dès le vendredi. (« Je te l'ai dit mardi ! » — oui, quelque part au-dessus des photos d'épicerie.)</li>
+      <li><strong>L'agenda bourré de corvées</strong> — « Sortir les poubelles » déguisé en réunion, jusqu'à ce que l'agenda soit si bruyant que les vrais rendez-vous s'y noient.</li>
+      <li><strong>La note partagée</strong> — une liste qui s'allonge par le bas, sans dates, sans responsables et sans état « fait ».</li>
+    </ul>
+    <h2>Les outils ne sont pas le problème. C'est la couche manquante.</h2>
+    <p>Sheets, Drive et Agenda sont excellents dans ce qu'ils font : <strong>ranger, partager et planifier</strong>. Ce qui manque, c'est la mince couche devant eux — celle qui note une tâche en cinq secondes, comprend « jeudi, haute priorité, pour Alex », la met devant la bonne personne au bon moment, et fait revenir la routine la semaine suivante.</p>
+    <p>Sans cette couche, c'est l'humain qui devient la couche. Quelqu'un doit taper dans la grille, patrouiller le fil et penser à ouvrir la note. Ce n'est pas un problème d'outil ; c'est un problème d'interface.</p>
+    <h2>Gardez les outils. Ajoutez la couche.</h2>
+    <p>C'est le pari de <strong>ConsiderTaskDone</strong>. Vos tâches restent exactement où elles sont déjà — <strong>dans vos propres feuilles Google Sheets, dans votre propre Drive</strong>, partagées avec les mêmes personnes, sous le même compte Google. Par-dessus :</p>
+    <ul>
+      <li><strong>La capture vocale</strong> — dictez la tâche ; la date, la priorité, la catégorie et la personne sont analysées pour vous, sur l'appareil.</li>
+      <li><strong>Des rappels qui utilisent bien votre agenda</strong> — les tâches se reflètent dans Google Agenda comme un vrai agenda, pas comme de fausses réunions éparpillées.</li>
+      <li><strong>Un widget et des notifications sur Android</strong> — la liste vient à vous ; vous n'avez pas à penser à ouvrir une feuille de calcul.</li>
+      <li><strong>Aucun nouveau compte, aucun nouvel écosystème</strong> — si vous cessez un jour d'utiliser l'appli, vos feuilles restent à vous, lisibles telles quelles.</li>
+    </ul>
+    <p>Le résultat : un système de tâches avec une propriété qu'aucune appli à abonnement ne peut égaler — <strong>vos données n'ont jamais été sur nos serveurs</strong>. Il n'y a pas de serveurs. Il y a votre Drive, et une couche qui rend enfin son utilisation agréable.</p>
+    <div class="cta"><p>Gratuit sur le web, déblocage unique sur Android — aucun abonnement, aucune pub, aucun traqueur. Conçu au Québec, Canada.</p>
+    <a class="btn" href="https://app.considertaskdone.com">Essayer l'appli web gratuite</a> <a class="btn" href="/ClosedTest/">Devenir testeur Android</a></div>
+  </article>
+  </main>
+  <footer><a href="/blog/"><span data-en>← All articles</span><span data-fr>← Tous les articles</span></a> · <span data-en>Made in Québec, Canada</span><span data-fr>Conçu au Québec, Canada</span></footer>
+</div>
+<script>
+  function setLang(l){
+    document.querySelectorAll("[data-en]").forEach(function(e){ e.hidden = (l!=="en"); });
+    document.querySelectorAll("[data-fr]").forEach(function(e){ e.hidden = (l!=="fr"); });
+    document.getElementById("btn-en").classList.toggle("active", l==="en");
+    document.getElementById("btn-fr").classList.toggle("active", l==="fr");
+    document.documentElement.lang = l;
+    try{ localStorage.setItem("ctd-lang", l); }catch(e){}
+  }
+  var saved=null; try{ saved=localStorage.getItem("ctd-lang"); }catch(e){}
+  setLang(saved || ((navigator.language||"en").toLowerCase().indexOf("fr")===0 ? "fr" : "en"));
+  document.getElementById("btn-en").addEventListener("click", function(){ setLang("en"); });
+  document.getElementById("btn-fr").addEventListener("click", function(){ setLang("fr"); });
+</script>
+</body>
+</html>

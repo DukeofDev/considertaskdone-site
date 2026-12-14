@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Roommate chore app: split household tasks without the group-chat chaos — ConsiderTaskDone</title>
+<meta name="description" content="A shared chore board for roommates and shared housing: rotating chores that rebuild themselves, visible fairness, reminders from the system instead of a frustrated text. Each roommate keeps their own Google account. Free on the web, no subscription. Appli de corvées pour colocataires, gratuite sur le web, sans abonnement.">
+<style>
+  :root{ --bg:#141518; --surface:#1C1F22; --card:#222428; --primary:#7FE4B3; --text:#F5F5F5; --muted:#B9BDC4; }
+  *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.6}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 18px 56px}
+  header{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+  .brand{font-weight:700;color:var(--text);text-decoration:none} .brand span{color:var(--primary)}
+  nav{display:flex;gap:18px} nav a{color:var(--text);text-decoration:none;opacity:.85;font-size:.95rem} nav a:hover{opacity:1;text-decoration:underline}
+  .lang button{background:var(--surface);color:var(--text);border:1px solid #33373c;border-radius:999px;padding:6px 14px;cursor:pointer;font-size:.9rem}
+  .lang button.active{background:var(--primary);color:#10241a;border-color:var(--primary);font-weight:700}
+  h1{font-size:1.9rem;line-height:1.25;margin:26px 0 10px} h2{font-size:1.3rem;margin:30px 0 8px}
+  p, li{color:var(--muted)} p strong, li strong{color:var(--text)}
+  .meta{color:var(--muted);font-size:.9rem;margin-bottom:8px}
+  .cta{background:var(--surface);border-left:4px solid var(--primary);border-radius:8px;padding:14px 18px;margin:30px 0}
+  .btn{display:inline-block;background:var(--primary);color:#10241a;font-weight:700;text-decoration:none;padding:11px 18px;border-radius:12px;margin-top:8px}
+  footer{margin-top:44px;color:var(--muted);font-size:.9rem}
+  a{color:var(--primary)} [hidden]{display:none !important}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","name":"Roommate chore app — ConsiderTaskDone","url":"https://considertaskdone.com/colocataires/","inLanguage":["en","fr"],"description":"A shared chore board for roommates: rotating recurring chores, visible fairness, system reminders. Free on the web, no subscription."}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="/">Consider<span>Task</span>Done</a>
+    <nav><a href="/"><span data-en>Home</span><span data-fr>Accueil</span></a><a href="/blog/"><span data-en>Blog</span><span data-fr>Blogue</span></a><a href="/ClosedTest/"><span data-en>Become a tester</span><span data-fr>Devenir testeur</span></a></nav>
+    <div class="lang"><button id="btn-en" type="button">EN</button> <button id="btn-fr" type="button">FR</button></div>
+  </header>
+  <main>
+  <article data-en>
+    <h1>Roommate chores, settled by a board — not by the group chat</h1>
+    <p class="meta">Rotating chores, visible fairness, and reminders nobody has to send</p>
+    <p>Every shared house has the same three fights: the bathroom nobody cleaned, the "I did it last time" debate, and the passive-aggressive reminder text. None of them are really about cleaning. They're about <strong>memory and fairness</strong> — and a group chat is terrible at both.</p>
+    <h2>What a shared board changes</h2>
+    <ul>
+      <li><strong>Chores rotate on their own.</strong> Set the bathroom, the kitchen and the trash as recurring tasks; they come back on schedule without anyone re-assigning them.</li>
+      <li><strong>The record settles "last time".</strong> The board shows who did what, and when. No debate, no scorekeeping in anyone's head.</li>
+      <li><strong>The system sends the reminder.</strong> A notification is neutral; a roommate's third "hey, the trash…" text is not. Let the software be the bad guy.</li>
+      <li><strong>Everyone keeps their own account.</strong> Each roommate signs in with their own Google account. Someone moves out? Remove them from the board — the house's list stays, their account leaves with them.</li>
+      <li><strong>Shared supplies land instantly.</strong> Out of dish soap? Dictate it or type it in five seconds; everyone sees it before the next grocery run.</li>
+      <li><strong>No subscription to split.</strong> The web version is free and complete — one less bill to argue about in a house that already splits enough of them.</li>
+    </ul>
+    <h2>Your board lives in your own Google Drive</h2>
+    <p>Tasks are stored in a Google Sheet belonging to the board's owner — no chore-app server holding your household's business, no ads, no trackers. Export it, read it, keep it: it's a spreadsheet.</p>
+    <div class="cta"><p><strong>Free on the web, no subscription.</strong> The Android app adds a home-screen widget, background reminders and offline mode for a one-time unlock. Designed in Québec, Canada.</p>
+    <a class="btn" href="https://app.considertaskdone.com">Try the free web app</a> <a class="btn" href="/ClosedTest/">Become an Android tester</a></div>
+  </article>
+  <article data-fr>
+    <h1>Les corvées en colocation, réglées par un tableau — pas par le clavardage de groupe</h1>
+    <p class="meta">Corvées en rotation, équité visible, et des rappels que personne n'a à envoyer</p>
+    <p>Toutes les colocations ont les trois mêmes chicanes : la salle de bain que personne n'a lavée, le débat « c'est moi qui l'ai faite la dernière fois », et le texto de rappel passif-agressif. Aucune ne parle vraiment de ménage. Elles parlent de <strong>mémoire et d'équité</strong> — et un clavardage de groupe est mauvais dans les deux.</p>
+    <h2>Ce qu'un tableau partagé change</h2>
+    <ul>
+      <li><strong>Les corvées tournent toutes seules.</strong> Réglez la salle de bain, la cuisine et les poubelles en tâches récurrentes ; elles reviennent à l'horaire sans que personne ait à les réassigner.</li>
+      <li><strong>Le registre règle le « la dernière fois ».</strong> Le tableau montre qui a fait quoi, et quand. Aucun débat, aucun pointage dans la tête de personne.</li>
+      <li><strong>C'est le système qui envoie le rappel.</strong> Une notification, c'est neutre ; le troisième texto « heille, les poubelles… » d'un coloc, ça ne l'est pas. Laissez le logiciel jouer au méchant.</li>
+      <li><strong>Chacun garde son compte.</strong> Chaque colocataire se connecte avec son propre compte Google. Quelqu'un déménage ? Retirez-le du tableau — la liste de la maison reste, son compte part avec lui.</li>
+      <li><strong>Les achats communs atterrissent tout de suite.</strong> Plus de savon à vaisselle ? Dictez-le ou écrivez-le en cinq secondes ; tout le monde le voit avant la prochaine épicerie.</li>
+      <li><strong>Aucun abonnement à diviser.</strong> La version web est gratuite et complète — une facture de moins à se chicaner dans une maison qui en divise déjà assez.</li>
+    </ul>
+    <h2>Votre tableau vit dans votre propre Google Drive</h2>
+    <p>Les tâches sont rangées dans une feuille Google Sheets appartenant au propriétaire du tableau — aucun serveur d'appli de corvées ne détient les affaires de votre maisonnée, aucune pub, aucun traqueur. Exportez-la, lisez-la, gardez-la : c'est un tableur.</p>
+    <div class="cta"><p><strong>Gratuit sur le web, sans abonnement.</strong> L'appli Android ajoute un widget d'écran d'accueil, les rappels en arrière-plan et le mode hors ligne pour un achat unique. Conçu au Québec, Canada.</p>
+    <a class="btn" href="https://app.considertaskdone.com">Essayer l'appli web gratuite</a> <a class="btn" href="/ClosedTest/">Devenir testeur Android</a></div>
+  </article>
+  </main>
+  <footer><span data-en>Also: </span><span data-fr>Aussi : </span><a href="/familles/"><span data-en>For families</span><span data-fr>Pour les familles</span></a> · <a href="/tdah/"><span data-en>ADHD-friendly</span><span data-fr>Pensée pour le TDAH</span></a> · <a href="/alternatives/"><span data-en>No-subscription alternatives</span><span data-fr>Alternatives sans abonnement</span></a> · <span data-en>Made in Québec, Canada</span><span data-fr>Conçu au Québec, Canada</span></footer>
+</div>
+<script>
+  function setLang(l){
+    document.querySelectorAll("[data-en]").forEach(function(e){ e.hidden = (l!=="en"); });
+    document.querySelectorAll("[data-fr]").forEach(function(e){ e.hidden = (l!=="fr"); });
+    document.getElementById("btn-en").classList.toggle("active", l==="en");
+    document.getElementById("btn-fr").classList.toggle("active", l==="fr");
+    document.documentElement.lang = l;
+    try{ localStorage.setItem("ctd-lang", l); }catch(e){}
+  }
+  var saved=null; try{ saved=localStorage.getItem("ctd-lang"); }catch(e){}
+  setLang(saved || ((navigator.language||"en").toLowerCase().indexOf("fr")===0 ? "fr" : "en"));
+  document.getElementById("btn-en").addEventListener("click", function(){ setLang("en"); });
+  document.getElementById("btn-fr").addEventListener("click", function(){ setLang("fr"); });
+</script>
+</body>
+</html>

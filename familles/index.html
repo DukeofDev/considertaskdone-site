@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Family task manager: chores, errands and appointments everyone can see — ConsiderTaskDone</title>
+<meta name="description" content="A shared family task manager: household chores, errands, school deadlines and appointments on boards everyone can see, captured by voice, stored in your family's own Google Sheets. Free on the web, no subscription. Gestionnaire de tâches familial partagé, gratuit sur le web, sans abonnement.">
+<style>
+  :root{ --bg:#141518; --surface:#1C1F22; --card:#222428; --primary:#7FE4B3; --text:#F5F5F5; --muted:#B9BDC4; }
+  *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.6}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 18px 56px}
+  header{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+  .brand{font-weight:700;color:var(--text);text-decoration:none} .brand span{color:var(--primary)}
+  nav{display:flex;gap:18px} nav a{color:var(--text);text-decoration:none;opacity:.85;font-size:.95rem} nav a:hover{opacity:1;text-decoration:underline}
+  .lang button{background:var(--surface);color:var(--text);border:1px solid #33373c;border-radius:999px;padding:6px 14px;cursor:pointer;font-size:.9rem}
+  .lang button.active{background:var(--primary);color:#10241a;border-color:var(--primary);font-weight:700}
+  h1{font-size:1.9rem;line-height:1.25;margin:26px 0 10px} h2{font-size:1.3rem;margin:30px 0 8px}
+  p, li{color:var(--muted)} p strong, li strong{color:var(--text)}
+  .meta{color:var(--muted);font-size:.9rem;margin-bottom:8px}
+  .cta{background:var(--surface);border-left:4px solid var(--primary);border-radius:8px;padding:14px 18px;margin:30px 0}
+  .btn{display:inline-block;background:var(--primary);color:#10241a;font-weight:700;text-decoration:none;padding:11px 18px;border-radius:12px;margin-top:8px}
+  footer{margin-top:44px;color:var(--muted);font-size:.9rem}
+  a{color:var(--primary)} [hidden]{display:none !important}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","name":"Family task manager — ConsiderTaskDone","url":"https://considertaskdone.com/familles/","inLanguage":["en","fr"],"description":"Shared family boards for chores, errands and appointments, stored in your own Google Sheets. Free on the web, no subscription."}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="/">Consider<span>Task</span>Done</a>
+    <nav><a href="/"><span data-en>Home</span><span data-fr>Accueil</span></a><a href="/blog/"><span data-en>Blog</span><span data-fr>Blogue</span></a><a href="/ClosedTest/"><span data-en>Become a tester</span><span data-fr>Devenir testeur</span></a></nav>
+    <div class="lang"><button id="btn-en" type="button">EN</button> <button id="btn-fr" type="button">FR</button></div>
+  </header>
+  <main>
+  <article data-en>
+    <h1>A family task manager the whole household can actually see</h1>
+    <p class="meta">Chores, errands, school deadlines and appointments — one shared board per part of your life</p>
+    <p>A family runs on hundreds of small things: the permission slip due Friday, the furnace filter, who's picking up whom, the groceries running out. When those live in one person's head — or in a chat thread nobody can search — the same person ends up remembering, assigning and reminding. That's the <a href="/blog/charge-mentale/">mental load</a>, and it's a tooling problem, not a motivation problem.</p>
+    <h2>Built for how families actually work</h2>
+    <ul>
+      <li><strong>One board per part of life.</strong> Family, Work, the cabin, the kids — each board has its own colour, and the week view shows them all together, colour-coded.</li>
+      <li><strong>Everyone has their own account.</strong> Each member signs in with their own Google account — no shared family password, no "whose phone has the app".</li>
+      <li><strong>Captured from anywhere.</strong> Dictate from the car, the grocery aisle or the couch: "Sign the permission slip Thursday, for Lucas." Date, priority and person are filled in automatically.</li>
+      <li><strong>The system reminds, not a parent.</strong> Notifications and calendar entries carry the reminders, so "did you…?" leaves the conversation.</li>
+      <li><strong>Chores rebuild themselves.</strong> Garbage day, the monthly bills, the seasonal maintenance — recurring tasks come back on their own.</li>
+      <li><strong>Done work is visible.</strong> The board shows who did what. Invisible work is what starts arguments; visible work ends them.</li>
+    </ul>
+    <h2>Your family's data stays your family's</h2>
+    <p>ConsiderTaskDone stores everything in a Google Sheet in <strong>your own Google Drive</strong>. There is no ConsiderTaskDone server holding your household's life, no ads, no trackers — and if you ever stop using it, the sheet is still there, readable like any spreadsheet.</p>
+    <div class="cta"><p><strong>Free on the web for the whole family</strong> — no subscription, no per-member pricing. The Android app adds a home-screen widget, background reminders and full offline mode for a one-time unlock. Designed in Québec, Canada.</p>
+    <a class="btn" href="https://app.considertaskdone.com">Try the free web app</a> <a class="btn" href="/ClosedTest/">Become an Android tester</a></div>
+  </article>
+  <article data-fr>
+    <h1>Un gestionnaire de tâches familial que toute la maison peut vraiment voir</h1>
+    <p class="meta">Corvées, courses, échéances d'école et rendez-vous — un tableau partagé par sphère de votre vie</p>
+    <p>Une famille roule sur des centaines de petites choses : le formulaire à signer pour vendredi, le filtre de la fournaise, qui va chercher qui, l'épicerie qui achève. Quand tout ça vit dans la tête d'une seule personne — ou dans un fil de messages impossible à fouiller — c'est toujours la même personne qui se souvient, assigne et rappelle. C'est la <a href="/blog/charge-mentale/">charge mentale</a>, et c'est un problème d'outil, pas de motivation.</p>
+    <h2>Pensé pour la vraie vie des familles</h2>
+    <ul>
+      <li><strong>Un tableau par sphère de vie.</strong> Famille, Travail, le chalet, les enfants — chaque tableau a sa couleur, et la vue semaine les montre tous ensemble, codés par couleur.</li>
+      <li><strong>Chacun son compte.</strong> Chaque membre se connecte avec son propre compte Google — aucun mot de passe familial partagé, aucun « c'est sur le téléphone de qui, l'appli ? ».</li>
+      <li><strong>Noté de partout.</strong> Dictez depuis l'auto, l'allée d'épicerie ou le divan : « Signer le formulaire jeudi, pour Lucas. » La date, la priorité et la personne se remplissent automatiquement.</li>
+      <li><strong>C'est le système qui rappelle, pas un parent.</strong> Les notifications et les entrées d'agenda portent les rappels, et les « as-tu pensé à… ? » sortent de la conversation.</li>
+      <li><strong>Les corvées se rebâtissent toutes seules.</strong> Le jour des poubelles, les comptes du mois, l'entretien saisonnier — les tâches récurrentes reviennent d'elles-mêmes.</li>
+      <li><strong>Le travail fait se voit.</strong> Le tableau montre qui a fait quoi. C'est le travail invisible qui part les chicanes ; le travail visible les éteint.</li>
+    </ul>
+    <h2>Les données de votre famille restent à votre famille</h2>
+    <p>ConsiderTaskDone range tout dans une feuille Google Sheets de <strong>votre propre Google Drive</strong>. Aucun serveur ConsiderTaskDone ne détient la vie de votre maisonnée, aucune pub, aucun traqueur — et si vous cessez de l'utiliser un jour, la feuille est toujours là, lisible comme n'importe quel tableur.</p>
+    <div class="cta"><p><strong>Gratuit sur le web pour toute la famille</strong> — aucun abonnement, aucun prix par membre. L'appli Android ajoute un widget d'écran d'accueil, les rappels en arrière-plan et le mode hors ligne complet pour un achat unique. Conçu au Québec, Canada.</p>
+    <a class="btn" href="https://app.considertaskdone.com">Essayer l'appli web gratuite</a> <a class="btn" href="/ClosedTest/">Devenir testeur Android</a></div>
+  </article>
+  </main>
+  <footer><span data-en>Also: </span><span data-fr>Aussi : </span><a href="/tdah/"><span data-en>ADHD-friendly</span><span data-fr>Pensée pour le TDAH</span></a> · <a href="/colocataires/"><span data-en>For roommates</span><span data-fr>Pour colocataires</span></a> · <a href="/alternatives/"><span data-en>No-subscription alternatives</span><span data-fr>Alternatives sans abonnement</span></a> · <span data-en>Made in Québec, Canada</span><span data-fr>Conçu au Québec, Canada</span></footer>
+</div>
+<script>
+  function setLang(l){
+    document.querySelectorAll("[data-en]").forEach(function(e){ e.hidden = (l!=="en"); });
+    document.querySelectorAll("[data-fr]").forEach(function(e){ e.hidden = (l!=="fr"); });
+    document.getElementById("btn-en").classList.toggle("active", l==="en");
+    document.getElementById("btn-fr").classList.toggle("active", l==="fr");
+    document.documentElement.lang = l;
+    try{ localStorage.setItem("ctd-lang", l); }catch(e){}
+  }
+  var saved=null; try{ saved=localStorage.getItem("ctd-lang"); }catch(e){}
+  setLang(saved || ((navigator.language||"en").toLowerCase().indexOf("fr")===0 ? "fr" : "en"));
+  document.getElementById("btn-en").addEventListener("click", function(){ setLang("en"); });
+  document.getElementById("btn-fr").addEventListener("click", function(){ setLang("fr"); });
+</script>
+</body>
+</html>

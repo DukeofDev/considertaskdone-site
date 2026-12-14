@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#141518">
+<title>ConsiderTaskDone — Liste de tâches partagée gratuite pour familles et couples, sans abonnement</title>
+<meta name="description" content="Liste de tâches partagée, simple et rapide, pour les couples, les familles et les petites équipes. Dictée vocale, mode hors ligne, rappels — vos tâches restent dans vos propres feuilles Google Sheets, pas sur nos serveurs. Sans abonnement, sans pub : gratuit sur le web, achat unique sur Android.">
+<meta name="keywords" content="liste de tâches partagée, tâches en famille, application de tâches pour couples, gestionnaire de tâches Google Sheets, dictée vocale, charge mentale, tâches ménagères partagées, alternative à Todoist, alternative à Microsoft To Do, shared task list, family task manager">
+<link rel="canonical" href="https://considertaskdone.com/fr/">
+<link rel="alternate" hreflang="en" href="https://considertaskdone.com/">
+<link rel="alternate" hreflang="fr" href="https://considertaskdone.com/fr/">
+<link rel="alternate" hreflang="x-default" href="https://considertaskdone.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ConsiderTaskDone">
+<meta property="og:title" content="ConsiderTaskDone — Dites-le une fois, tâche réglée.">
+<meta property="og:locale" content="fr_CA">
+<meta property="og:locale:alternate" content="en_CA">
+<meta property="og:description" content="Des tâches partagées pour les couples, les familles et les petites équipes — dans vos propres feuilles Google Sheets. Gratuit sur le web, achat unique sur Android. Aucun abonnement.">
+<meta property="og:url" content="https://considertaskdone.com/fr/">
+<meta property="og:image" content="https://considertaskdone.com/assets/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ConsiderTaskDone — free shared task manager and to-do list app for families, in your own Google Sheets. No subscription.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://considertaskdone.com/assets/og-card.png">
+<meta name="twitter:title" content="ConsiderTaskDone — Dites-le une fois, tâche réglée.">
+<meta name="twitter:description" content="Des tâches partagées dans vos propres feuilles Google Sheets. Dictez une tâche — la date, la priorité et le membre se remplissent pour vous. Gratuit sur le web.">
+<meta name="twitter:image" content="https://considertaskdone.com/icone-play-512.png">
+<link rel="icon" type="image/png" href="/icone-play-512.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "ConsiderTaskDone",
+  "url": "https://considertaskdone.com/fr/",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web, Android",
+  "description": "Shared task manager for couples, families and small teams. Tasks are dictated by voice, parsed locally, and stored in the user's own Google Sheets. Free web version; Android app with a one-time unlock.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "CAD", "description": "Free web version. Android: 1-month free trial, then a one-time unlock (launch price CA$2.99, regular CA$12.99). No subscription." },
+  "author": { "@type": "Person", "name": "Eric Lalonde-Duval" },
+  "softwareHelp": "https://app.considertaskdone.com/",
+  "downloadUrl": "https://app.considertaskdone.com/"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "Is there a task app that stores my tasks in Google Sheets?", "acceptedAnswer": { "@type": "Answer", "text": "Yes — ConsiderTaskDone stores your tasks in a Google Sheet in your own Google Drive. There is no separate server and no account to create: your data stays in your Google account." } },
+    { "@type": "Question", "name": "What is a good shared task app for couples and families?", "acceptedAnswer": { "@type": "Answer", "text": "ConsiderTaskDone is built for couples, families and small teams: share one sheet and everyone sees the same tasks. You can dictate tasks by voice and the app fills in the date, priority, category and member automatically." } },
+    { "@type": "Question", "name": "How is ConsiderTaskDone different from Todoist, Microsoft To Do, Any.do or TickTick?", "acceptedAnswer": { "@type": "Answer", "text": "Those apps store your tasks on their own servers and most charge a subscription for sharing and reminders. ConsiderTaskDone stores tasks in your own Google Sheets, is free on the web, and the Android app is a single one-time payment — no subscription." } },
+    { "@type": "Question", "name": "Does ConsiderTaskDone work offline?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Tasks are cached on your device and changes made offline are queued and synced to your sheet when the network returns." } },
+    { "@type": "Question", "name": "Existe-t-il une application de tâches qui range mes tâches dans Google Sheets ?", "acceptedAnswer": { "@type": "Answer", "text": "Oui — ConsiderTaskDone range vos tâches dans une feuille Google Sheets de votre propre Google Drive. Aucun serveur séparé, aucun compte à créer : vos données restent dans votre compte Google." } }
+  ]
+}
+</script>
+<style>
+  :root {
+    color-scheme: dark;
+    --accent: #7FE4B3;
+    --accent-hover: #A5F0CD;
+    --accent-muted: #173D2C;
+    --background: #141518;
+    --surface: #222428;
+    --surface-secondary: #1C1F22;
+    --border: #2E3237;
+    --text-primary: #F5F5F5;
+    --text-secondary: #B8BCC0;
+    --text-muted: #8A8F94;
+    --font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px;
+    --space-5: 24px; --space-6: 32px; --space-7: 48px; --space-8: 64px; --space-9: 80px;
+    --radius-sm: 8px; --radius-md: 12px; --radius-lg: 16px; --radius-xl: 24px; --radius-pill: 999px;
+    --container-max: 1120px;
+    --touch-target: 48px;
+    --transition-fast: 150ms ease;
+    --transition-normal: 200ms ease;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: var(--font-family); background: var(--background); color: var(--text-primary); line-height: 1.6; font-size: 16px; }
+  .wrap { max-width: var(--container-max); margin: 0 auto; padding: 0 20px; }
+  @media (min-width: 600px) { .wrap { padding: 0 32px; } }
+  a { transition: color var(--transition-fast); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+  .skip { position: absolute; left: -9999px; top: 0; background: var(--accent); color: #141518; padding: var(--space-3) var(--space-4); border-radius: 0 0 var(--radius-md) 0; font-weight: 600; z-index: 10; text-decoration: none; }
+  .skip:focus { left: 0; }
+  .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+  /* Header */
+  header { height: 64px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--border); }
+  header .brand { display: flex; align-items: center; gap: var(--space-3); font-weight: 700; font-size: 18px; color: var(--text-primary); text-decoration: none; }
+  header .brand img { width: 32px; height: 32px; border-radius: var(--radius-sm); }
+  header nav { display: flex; gap: 22px; align-items: center; }
+  header nav a { color: var(--text-primary); text-decoration: none; font-size: 15px; opacity: .85; }
+  header nav a:hover { opacity: 1; text-decoration: underline; }
+  .lang { background: none; border: 1px solid var(--border); color: var(--text-primary); border-radius: var(--radius-pill); padding: var(--space-2) var(--space-4); cursor: pointer; font-size: 14px; min-height: var(--touch-target); font-family: inherit; transition: border-color var(--transition-fast), color var(--transition-fast); }
+  .lang:hover { border-color: var(--accent); color: var(--accent); }
+
+  /* Hero */
+  .hero { position: relative; isolation: isolate; overflow: hidden; background: radial-gradient(ellipse at 80% 45%, rgba(127,228,179,.13), transparent 55%); }
+  .hero-inner { display: grid; grid-template-columns: 1fr; gap: var(--space-6); align-items: center; padding: var(--space-7) 0 var(--space-8); text-align: center; }
+  .hero h1 { font-size: 32px; line-height: 1.15; letter-spacing: -.02em; font-weight: 800; }
+  .hero .slogan { color: var(--accent); font-size: 22px; font-weight: 600; margin-top: var(--space-2); }
+  .hero p.sub { color: var(--text-secondary); max-width: 36rem; margin: var(--space-4) auto 0; }
+  .hero-illus { order: 4; }
+  .hero-illustration { display: block; width: 100%; max-width: 760px; height: auto; margin: 0 auto; object-fit: contain; user-select: none; pointer-events: none; }
+  .cta { order: 5; margin-top: var(--space-5); display: flex; flex-direction: column; gap: var(--space-3); }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2); min-height: 52px; padding: var(--space-3) var(--space-5); border-radius: var(--radius-pill); font-weight: 600; font-size: 16px; text-decoration: none; transition: background var(--transition-fast), border-color var(--transition-fast), color var(--transition-fast); }
+  .btn svg { flex: none; }
+  .btn-main { background: var(--accent); color: #141518; }
+  .btn-main:hover { background: var(--accent-hover); }
+  .btn-ghost { background: transparent; border: 1px solid rgba(127,228,179,.35); color: var(--text-primary); }
+  .btn-ghost:hover { border-color: var(--accent); }
+  .btn .sub2 { display: block; font-weight: 400; font-size: 12px; opacity: .75; line-height: 1.3; text-align: left; }
+  @media (min-width: 900px) {
+    .hero-inner { grid-template-columns: 55fr 45fr; gap: var(--space-7); text-align: left; min-height: 420px; padding: var(--space-8) 0; }
+    .hero h1 { font-size: 48px; }
+    .hero .slogan { font-size: 28px; }
+    .hero p.sub { margin-left: 0; }
+    .hero-copy { grid-column: 1; }
+    .hero-illus { order: 0; grid-column: 2; grid-row: 1; }
+    .cta { order: 0; flex-direction: row; flex-wrap: wrap; }
+    .btn { width: auto; }
+  }
+  @media (max-width: 899px) { .btn { width: 100%; } }
+
+  /* Sections */
+  section { padding: 40px 0; }
+  @media (min-width: 900px) { section { padding: 72px 0; } }
+  h2 { font-size: 23px; text-align: center; margin-bottom: var(--space-6); font-weight: 700; letter-spacing: -.01em; }
+  @media (min-width: 900px) { h2 { font-size: 26px; } }
+  .grid { display: grid; grid-template-columns: 1fr; gap: var(--space-4); }
+  @media (min-width: 600px) { .grid-features { grid-template-columns: 1fr 1fr; } }
+  @media (min-width: 900px) { .grid-questions { grid-template-columns: repeat(3, 1fr); } }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: var(--space-5); transition: border-color var(--transition-normal); }
+  .card:hover { border-color: #3A3F45; }
+  .card-feature { display: flex; gap: var(--space-4); }
+  .card-feature .icon { flex: none; color: var(--accent); }
+  .card-feature .icon svg { width: 30px; height: 30px; display: block; }
+  .card h3 { color: var(--accent); font-size: 16px; margin-bottom: var(--space-1); font-weight: 600; }
+  @media (min-width: 900px) { .card h3 { font-size: 17px; } }
+  .card p { color: var(--text-secondary); font-size: 15px; }
+
+  /* Comparison table */
+  .comparison-table { width: 100%; border-collapse: separate; border-spacing: 0; border: 1px solid var(--border); border-radius: var(--radius-lg); overflow: hidden; background: var(--surface-secondary); font-size: 15px; }
+  .comparison-table th, .comparison-table td { padding: 14px 20px; border-bottom: 1px solid var(--border); text-align: left; }
+  .comparison-table thead { background: #232629; }
+  .comparison-table thead th { color: var(--accent); font-weight: 600; }
+  .comparison-table tbody tr:last-child td, .comparison-table tbody tr:last-child th { border-bottom: 0; }
+  .comparison-table td:first-child, .comparison-table th[scope="row"] { color: var(--text-secondary); text-align: left; }
+  .comparison-table td.c, .comparison-table th.c { text-align: center; }
+  .table-note { text-align: center; color: var(--text-secondary); margin-top: var(--space-4); font-size: 15px; }
+
+  .from-apps { max-width: 800px; margin: 0 auto; text-align: center; color: var(--text-secondary); }
+  .from-apps strong { color: var(--text-primary); }
+
+  /* Pricing */
+  .price { text-align: center; }
+  .price .big { font-size: 32px; font-weight: 700; line-height: 1.3; max-width: 760px; margin: 0 auto; }
+  .price .big .amount { color: var(--accent); font-weight: 700; }
+  .price p.desc { color: var(--text-secondary); font-size: 16px; max-width: 760px; margin: var(--space-4) auto 0; }
+
+  /* Footer */
+  footer { border-top: 1px solid var(--border); padding: var(--space-6) 0 var(--space-7); text-align: center; font-size: 14px; color: var(--text-muted); }
+  @media (max-width: 599px) { footer { font-size: 13px; } }
+  footer a { color: var(--accent); text-decoration: none; }
+  footer a:hover { color: var(--accent-hover); }
+  footer .copy { margin-top: var(--space-2); color: var(--text-muted); }
+
+  [lang-fr] { display: none; }
+  html.fr [lang-fr] { display: revert; }
+  html.fr [lang-en] { display: none; }
+  html.fr .hero .slogan[lang-en], html:not(.fr) .hero .slogan[lang-fr] { display: none; }
+  span[lang-fr], span[lang-en] { display: inline; }
+  html.fr span[lang-en] { display: none; }
+  html:not(.fr) span[lang-fr] { display: none; }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; }
+  }
+
+.shots{display:flex;gap:16px;overflow-x:auto;padding:6px 2px 14px;scroll-snap-type:x mandatory}
+.shots figure{flex:0 0 auto;width:228px;scroll-snap-align:start}
+.shots img{width:100%;height:auto;border-radius:18px;border:1px solid #33363b;display:block}
+.shots figcaption{margin-top:8px;font-size:.92rem;color:var(--muted);text-align:center}
+@media (min-width:900px){.shots{flex-wrap:wrap;overflow:visible}.shots figure{width:calc(20% - 13px)}}
+</style>
+<script>
+  (function () {
+    try {
+      var saved = localStorage.getItem('ctd-lang');
+      var fr = saved ? saved === 'fr' : true;
+      if (fr) { document.documentElement.classList.add('fr'); document.documentElement.lang = 'fr'; }
+    } catch (e) { document.documentElement.classList.add('fr'); }
+  })();
+</script>
+</head>
+<body>
+<a class="skip" href="#contenu"><span lang-en>Skip to content</span><span lang-fr>Aller au contenu</span></a>
+<div class="wrap">
+  <header>
+    <a class="brand" href="/"><img src="/icone-play-512.png" alt="">ConsiderTaskDone</a>
+    <nav>
+      <a href="/blog/"><span lang-en>Blog</span><span lang-fr>Blogue</span></a>
+      <a href="/ClosedTest/"><span lang-en>Become a tester</span><span lang-fr>Devenir testeur</span></a>
+    </nav>
+    <button class="lang" id="langBtn" aria-label="Switch language / Changer de langue">EN / FR</button>
+  </header>
+</div>
+
+<main id="contenu">
+<div class="hero">
+  <div class="wrap">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <h1>ConsiderTaskDone</h1>
+        <p class="slogan" lang-en>Say it once, task done.</p>
+        <p class="slogan" lang-fr>Dites-le une fois, tâche réglée.</p>
+        <p class="sub" lang-en>Shared tasks for couples, families and small teams — stored in your own Google Sheets. Dictate a task, the app fills in the date, priority, category and member for you.</p>
+        <p class="sub" lang-fr>Des tâches partagées pour les couples, les familles et les petites équipes — dans vos propres feuilles Google Sheets. Dictez une tâche, l'appli remplit la date, la priorité, la catégorie et le membre pour vous.</p>
+        <div class="cta">
+          <a class="btn btn-main" href="https://app.considertaskdone.com"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20"/></svg><span lang-en>Open the free web app</span><span lang-fr>Ouvrir l'appli web gratuite</span></a>
+          <a class="btn btn-ghost" href="#android"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="8" width="10" height="11" rx="2"/><path d="M10 8V5M14 8V5M4 13v3M20 13v3M10 13h.01M14 13h.01"/></svg><span><span lang-en>Android app</span><span lang-fr>Appli Android</span><span class="sub2" lang-en>coming soon</span><span class="sub2" lang-fr>bientôt</span></span></a>
+        </div>
+      </div>
+      <div class="hero-illus">
+        <img class="hero-illustration" src="/assets/considertaskdone-hero.svg" alt="ConsiderTaskDone — dictate a task on your phone, it lands in your Google Sheet" width="760" height="440" fetchpriority="high">
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <section aria-labelledby="titre-atouts">
+    <h2 id="titre-atouts" lang-en>Why people like it</h2>
+    <h2 lang-fr>Pourquoi on l'aime</h2>
+    <div class="grid grid-features">
+      <div class="card card-feature">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 19v3"/></svg></div>
+        <div><h3 lang-en>Dictate, don't type</h3><h3 lang-fr>Dictez, ne tapez plus</h3>
+        <p lang-en>"Call the dentist tomorrow at 2 pm, high priority, for Alex" — parsed locally on your device, in English or French.</p>
+        <p lang-fr>« Appeler le dentiste demain à 14 h, priorité haute, pour Alex » — analysé localement sur votre appareil, en français ou en anglais.</p></div>
+      </div>
+      <div class="card card-feature">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <div><h3 lang-en>Your data stays yours</h3><h3 lang-fr>Vos données restent à vous</h3>
+        <p lang-en>Tasks live in a Google Sheet in your own Drive. No account to create, no ads, no trackers, nothing sold.</p>
+        <p lang-fr>Les tâches vivent dans une feuille Google Sheets de votre propre Drive. Aucun compte à créer, aucune pub, aucun traqueur, rien n'est vendu.</p></div>
+      </div>
+      <div class="card card-feature">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.2 3.4-5 6.5-5s5.7 1.8 6.5 5M16 4.6a3.5 3.5 0 0 1 0 6.8M17.5 15.3c2 .6 3.5 2.2 4 4.7"/></svg></div>
+        <div><h3 lang-en>Shared in one tap</h3><h3 lang-fr>Partagé en un geste</h3>
+        <p lang-en>Share the sheet with your partner or your team — everyone sees the same tasks, on web or Android.</p>
+        <p lang-fr>Partagez la feuille avec votre conjoint ou votre équipe — tout le monde voit les mêmes tâches, sur le web ou Android.</p></div>
+      </div>
+      <div class="card card-feature">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9a15 15 0 0 1 20 0M5.5 12.5a10 10 0 0 1 13 0M9 16a5 5 0 0 1 6 0M12 19.5h.01M3 3l18 18"/></svg></div>
+        <div><h3 lang-en>Works offline</h3><h3 lang-fr>Fonctionne hors ligne</h3>
+        <p lang-en>Your tasks are cached on your device; changes made offline sync when the network returns.</p>
+        <p lang-fr>Vos tâches sont en cache sur votre appareil ; les changements hors ligne se synchronisent au retour du réseau.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="showcase" aria-labelledby="titre-showcase">
+   <h2 id="titre-showcase"><span lang-en>See it in action</span><span lang-fr>Voyez-la en action</span></h2>
+   <div class="shots">
+<figure lang-en><img src="/assets/shot-1-accueil-tableaux-en.png" alt="ConsiderTaskDone home: boards Family, Work and Cabin with colour dots, week strip and today’s tasks" loading="lazy" width="1080" height="1920"><figcaption>All your boards, one home screen</figcaption></figure>
+<figure lang-fr><img src="/assets/shot-1-accueil-tableaux-fr.png" alt="Accueil ConsiderTaskDone : tableaux Famille, Travail et Chalet avec pastilles de couleur, semaine et tâches du jour" loading="lazy" width="1080" height="1920"><figcaption>Tous vos tableaux, un seul accueil</figcaption></figure>
+<figure lang-fr><img src="/assets/shot-4-widget-fr.png" alt="Le widget ConsiderTaskDone sur l'écran d'accueil : les tâches du jour, un retard en rouge, actualisation et dictée" loading="lazy" width="921" height="1637"><figcaption>Le widget, sur votre écran d'accueil</figcaption></figure>
+<figure lang-fr><img src="/assets/shot-7-nouvelle-tache-micro-fr.png" alt="Nouvelle tâche depuis le widget : le volet d'ajout avec le micro pour dicter" loading="lazy" width="921" height="1637"><figcaption>Nouvelle tâche au micro, sans ouvrir l'appli</figcaption></figure>
+<figure lang-fr><img src="/assets/shot-8-appui-long-fr.png" alt="Appui long sur l'icône ConsiderTaskDone : les raccourcis Nouvelle tâche et Dictée" loading="lazy" width="496" height="666"><figcaption>Appui long sur l'icône : dicter sans ouvrir</figcaption></figure>
+<figure lang-en><img src="/assets/shot-2-dictee-en.png" alt="Dictating a task: the app shows what it understood — title, due date and priority — analyzed on the device" loading="lazy" width="1080" height="1920"><figcaption>Say it — the fields fill themselves</figcaption></figure>
+<figure lang-fr><img src="/assets/shot-2-dictee-fr.png" alt="Dictée d’une tâche : l’appli montre ce qu’elle a compris — titre, échéance et priorité — analysé sur l’appareil" loading="lazy" width="1080" height="1920"><figcaption>Dictez — les champs se remplissent</figcaption></figure>
+<figure lang-en><img src="/assets/shot-3-semaine-couleurs-en.png" alt="Week view with events colour-coded by board" loading="lazy" width="1080" height="1920"><figcaption>Your week, colour-coded by board</figcaption></figure>
+<figure lang-fr><img src="/assets/shot-3-semaine-couleurs-fr.png" alt="Vue semaine avec les événements colorés par tableau" loading="lazy" width="1080" height="1920"><figcaption>Votre semaine, en couleurs par tableau</figcaption></figure>
+<figure lang-en><img src="/assets/shot-5b-glisser-pendant-en.png" alt="Swiping a task sideways to reveal the Done action" loading="lazy" width="1080" height="1920"><figcaption>Swipe a task to mark it done</figcaption></figure>
+<figure lang-fr><img src="/assets/shot-5b-glisser-pendant-fr.png" alt="Balayage d’une tâche pour révéler l’action Terminé" loading="lazy" width="1080" height="1920"><figcaption>Balayez une tâche pour la marquer terminée</figcaption></figure>
+<figure lang-en><img src="/assets/shot-6-membres-partage-en.png" alt="Members and sharing screen of a board" loading="lazy" width="1080" height="1920"><figcaption>Share a board with your people</figcaption></figure>
+<figure lang-fr><img src="/assets/shot-6-membres-partage-fr.png" alt="Écran des membres et du partage d’un tableau" loading="lazy" width="1080" height="1920"><figcaption>Partagez un tableau avec vos proches</figcaption></figure>
+   </div>
+  </section>
+  <section id="android" aria-labelledby="titre-comparatif">
+    <h2 id="titre-comparatif" lang-en>Web or Android?</h2>
+    <h2 lang-fr>Web ou Android ?</h2>
+    <table class="comparison-table">
+      <caption class="visually-hidden"><span lang-en>Comparison of the web and Android versions</span><span lang-fr>Comparaison des versions web et Android</span></caption>
+      <thead><tr><th scope="col"><span class="visually-hidden"><span lang-en>Feature</span><span lang-fr>Fonction</span></span></th><th class="c" scope="col">Web</th><th class="c" scope="col">Android</th></tr></thead>
+      <tbody>
+      <tr><th scope="row" style="font-weight:400" lang-en>Tasks, sharing, multiple boards</th><th scope="row" style="font-weight:400" lang-fr>Tâches, partage, plusieurs tableaux</th><td class="c">✓</td><td class="c">✓</td></tr>
+      <tr><th scope="row" style="font-weight:400" lang-en>Dictation</th><th scope="row" style="font-weight:400" lang-fr>Dictée</th><td class="c"><span lang-en>Browser (if supported)</span><span lang-fr>Navigateur (si pris en charge)</span></td><td class="c"><span lang-en>Phone's own</span><span lang-fr>Celle du téléphone</span></td></tr>
+      <tr><th scope="row" style="font-weight:400" lang-en>Price</th><th scope="row" style="font-weight:400" lang-fr>Prix</th><td class="c"><span lang-en>Free</span><span lang-fr>Gratuit</span></td><td class="c"><span lang-en>30-day trial, then one-time unlock</span><span lang-fr>Essai 30 jours, puis achat unique</span></td></tr>
+      <tr><th scope="row" style="font-weight:400" lang-en>Sign-in</th><th scope="row" style="font-weight:400" lang-fr>Connexion</th><td class="c"><span lang-en>Tap "Reconnect" after an hour</span><span lang-fr>« Reconnecter » après une heure</span></td><td class="c"><span lang-en>Stays signed in</span><span lang-fr>Reste connecté</span></td></tr>
+      <tr><th scope="row" style="font-weight:400" lang-en>Reminders</th><th scope="row" style="font-weight:400" lang-fr>Rappels</th><td class="c"><span lang-en>Via Google Calendar (optional)</span><span lang-fr>Par Google Agenda (option)</span></td><td class="c"><span lang-en>Phone notifications</span><span lang-fr>Notifications du téléphone</span></td></tr>
+      <tr><th scope="row" style="font-weight:400" lang-en>Offline</th><th scope="row" style="font-weight:400" lang-fr>Hors ligne</th><td class="c">✓ <span lang-en>sends after reconnecting</span><span lang-fr>envoi après reconnexion</span></td><td class="c">✓ <span lang-en>sends automatically</span><span lang-fr>envoi automatique</span></td></tr>
+      <tr><th scope="row" style="font-weight:400" lang-en>Home-screen widget</th><th scope="row" style="font-weight:400" lang-fr>Widget d'écran d'accueil</th><td class="c">—</td><td class="c">✓</td></tr>
+      <tr><th scope="row" style="font-weight:400" lang-en>Share text or a link into the app</th><th scope="row" style="font-weight:400" lang-fr>Partager un texte ou un lien vers l'appli</th><td class="c">—</td><td class="c">✓</td></tr>
+      <tr><th scope="row" style="font-weight:400" lang-en>Long-press shortcuts</th><th scope="row" style="font-weight:400" lang-fr>Raccourcis par appui long</th><td class="c">—</td><td class="c">✓</td></tr>
+      </tbody>
+    </table>
+    <p class="table-note" lang-en>The web version is free and complete — we say it openly. The app just removes the daily friction.</p>
+    <p class="table-note" lang-fr>La version web est gratuite et complète — on l'assume ouvertement. L'appli enlève simplement les frictions du quotidien.</p>
+  </section>
+
+  <section aria-labelledby="titre-concurrents">
+    <h2 id="titre-concurrents" lang-en>Coming from Todoist, Microsoft To Do, Any.do or TickTick?</h2>
+    <h2 lang-fr>Vous venez de Todoist, Microsoft To Do, Any.do ou TickTick ?</h2>
+    <p class="from-apps" lang-en>Those are good apps — but your tasks live on their servers, and sharing or reminders usually mean a subscription. ConsiderTaskDone takes the opposite bet: your tasks stay in <strong>your own Google Drive</strong>, the web version is free and complete, and the Android app is <strong>one payment, once</strong>. If you like the idea of a to-do list you actually own, try it.</p>
+    <p class="from-apps" lang-fr>Ce sont de bonnes applis — mais vos tâches vivent sur leurs serveurs, et le partage ou les rappels veulent souvent dire un abonnement. ConsiderTaskDone prend le pari inverse : vos tâches restent dans <strong>votre propre Google Drive</strong>, la version web est gratuite et complète, et l'appli Android est <strong>un seul paiement, une fois</strong>. Si l'idée d'une liste de tâches qui vous appartient vous parle, essayez-la.</p>
+  </section>
+
+  <section aria-labelledby="titre-cerveaux">
+    <h2 id="titre-cerveaux" lang-en>Made for busy and neurodivergent brains — ADHD, autism</h2>
+    <h2 lang-fr>Pensée pour les cerveaux débordés et neurodivergents — TDAH, autisme</h2>
+    <p lang-en>If it isn't captured, it evaporates — so don't write it down, <strong>say it</strong>. ConsiderTaskDone was built to remove every step between "I should…" and "it's on the board", which is exactly where most task managers fail people with ADHD or autism:</p>
+    <p lang-fr>Si ce n'est pas noté, ça s'évapore — alors ne l'écrivez pas, <strong>dites-le</strong>. ConsiderTaskDone a été conçue pour enlever chaque étape entre « il faudrait que… » et « c'est au tableau » — exactement là où la plupart des applis de tâches laissent tomber les personnes avec un TDAH ou un autisme :</p>
+    <div class="grid">
+      <div class="card"><h3 lang-en>🎙️ Capture before it evaporates</h3><h3 lang-fr>🎙️ Noté avant que ça s'évapore</h3>
+        <p lang-en>Dictate the task out loud — date, priority and person are filled in for you. No typing, no sorting, no choosing a project first. The lowest-friction capture of any to-do list app.</p>
+        <p lang-fr>Dictez la tâche à voix haute — la date, la priorité et la personne se remplissent toutes seules. Rien à taper, rien à trier, aucun projet à choisir d'abord. La capture la plus simple qui soit pour une liste de tâches.</p></div>
+      <div class="card"><h3 lang-en>👀 Always in sight</h3><h3 lang-fr>👀 Toujours sous les yeux</h3>
+        <p lang-en>Out of sight really does mean out of mind. The Android home-screen widget keeps today's tasks visible every time you unlock your phone — no app to remember to open.</p>
+        <p lang-fr>Loin des yeux, loin de la tête — pour vrai. Le widget Android garde les tâches du jour visibles chaque fois que vous déverrouillez votre téléphone. Aucune appli à penser d'ouvrir.</p></div>
+      <div class="card"><h3 lang-en>🔔 Memory lives outside your head</h3><h3 lang-fr>🔔 La mémoire vit hors de votre tête</h3>
+        <p lang-en>Phone notifications and Google Calendar do the remembering for you, and recurring tasks rebuild the routine automatically — executive function not required.</p>
+        <p lang-fr>Les notifications du téléphone et Google Agenda se souviennent à votre place, et les tâches récurrentes rebâtissent la routine automatiquement — fonctions exécutives non requises.</p></div>
+      <div class="card"><h3 lang-en>🤝 Shared, without the nagging</h3><h3 lang-fr>🤝 Partagé, sans harcèlement</h3>
+        <p lang-en>Your partner, family or roommates see the same board — nobody has to play reminder police, and asking "did you…?" becomes unnecessary.</p>
+        <p lang-fr>Votre partenaire, votre famille ou vos colocataires voient le même tableau — personne n'a à jouer à la police des rappels, et les « as-tu pensé à… ? » deviennent inutiles.</p></div>
+      <div class="card"><h3 lang-en>🌿 Calm by design</h3><h3 lang-fr>🌿 Calme par conception</h3>
+        <p lang-en>No ads, no streaks, no guilt mechanics, no subscription countdown. A predictable tool that stays the same — and a routine app autistic and ADHD users can actually stick with.</p>
+        <p lang-fr>Aucune pub, aucune série à maintenir, aucune mécanique de culpabilité, aucun compte à rebours d'abonnement. Un outil prévisible qui reste le même — une appli de routines que les personnes autistes ou avec un TDAH peuvent vraiment garder.</p></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="titre-questions">
+    <h2 id="titre-questions" lang-en>Questions</h2>
+    <h2 lang-fr>Questions</h2>
+    <div class="grid grid-questions">
+      <div class="card"><h3 lang-en>Where are my tasks stored?</h3><h3 lang-fr>Où sont rangées mes tâches ?</h3>
+        <p lang-en>In a Google Sheet in your own Google Drive. No separate server, no account to create.</p>
+        <p lang-fr>Dans une feuille Google Sheets de votre propre Google Drive. Aucun serveur séparé, aucun compte à créer.</p></div>
+      <div class="card"><h3 lang-en>Is it really free on the web?</h3><h3 lang-fr>C'est vraiment gratuit sur le web ?</h3>
+        <p lang-en>Yes — free and complete. The Android app adds comfort (persistent sign-in, native notifications, full offline) for a one-time payment.</p>
+        <p lang-fr>Oui — gratuit et complet. L'appli Android ajoute le confort (connexion persistante, notifications natives, hors ligne complet) pour un paiement unique.</p></div>
+      <div class="card"><h3 lang-en>Which languages?</h3><h3 lang-fr>Quelles langues ?</h3>
+        <p lang-en>English and French, fully — interface and voice parsing alike.</p>
+        <p lang-fr>Français et anglais, au complet — l'interface comme l'analyse de la dictée.</p></div>
+      <div class="card"><h3 lang-en>A to-do list app without a subscription?</h3><h3 lang-fr>Une appli de tâches sans abonnement ?</h3>
+        <p lang-en>Exactly. Most task managers rent you your own list by the month. ConsiderTaskDone is free on the web, and the Android app is a single one-time payment — no monthly fee, no premium tier, no ads.</p>
+        <p lang-fr>Exactement. La plupart des gestionnaires de tâches vous louent votre propre liste au mois. ConsiderTaskDone est gratuit sur le web, et l'appli Android est un seul paiement unique — aucun frais mensuel, aucun palier premium, aucune pub.</p></div>
+      <div class="card"><h3 lang-en>Simple and fast — not another project tool?</h3><h3 lang-fr>Simple et rapide — pas un autre outil de projet ?</h3>
+        <p lang-en>Right. No boards-within-boards or 40 settings: dictate or type a task, and the date, priority and person are filled in for you. Household chores, family errands, team reminders — captured in seconds, shared instantly.</p>
+        <p lang-fr>Oui. Pas de tableaux dans des tableaux ni 40 réglages : dictez ou écrivez une tâche, et la date, la priorité et la personne se remplissent toutes seules. Corvées de la maison, courses de famille, rappels d'équipe — notés en quelques secondes, partagés aussitôt.</p></div>
+      <div class="card"><h3 lang-en>Does it work offline?</h3><h3 lang-fr>Ça fonctionne hors ligne ?</h3>
+        <p lang-en>Yes. Tasks are saved on your device and sent automatically when you're back online — at the cottage, in a basement, anywhere.</p>
+        <p lang-fr>Oui. Les tâches sont enregistrées sur votre appareil et envoyées automatiquement au retour du réseau — au chalet, au sous-sol, partout.</p></div>
+    </div>
+  </section>
+
+  <section class="price" aria-labelledby="titre-prix">
+    <h2 id="titre-prix" lang-en>Honest pricing</h2>
+    <h2 lang-fr>Un prix honnête</h2>
+    <p class="big" lang-en>Free on the web. <span class="amount">CA$2.99</span> on Android at launch.</p>
+    <p class="big" lang-fr>Gratuit sur le web. <span class="amount">2,99 $ CA</span> sur Android au lancement.</p>
+    <p class="desc" lang-en>Free download with a 1-month trial, then a single one-time unlock (regular price CA$12.99). No subscription, ever. Updates included as long as the app is maintained.</p>
+    <p class="desc" lang-fr>Téléchargement gratuit avec 1 mois d'essai, puis un seul déblocage unique (prix régulier 12,99 $ CA). Aucun abonnement, jamais. Mises à jour incluses tant que l'appli est maintenue.</p>
+  </section>
+
+</div>
+</main>
+<div class="wrap">
+  <footer>
+    <p><a href="https://app.considertaskdone.com/privacy.html"><span lang-en>Privacy policy</span><span lang-fr>Politique de confidentialité</span></a> · <a href="mailto:considertaskdone@gmail.com">considertaskdone@gmail.com</a></p>
+    <p class="copy">© 2026 ConsiderTaskDone</p>
+  </footer>
+</div>
+<script>
+  document.getElementById('langBtn').addEventListener('click', function () {
+    var fr = document.documentElement.classList.toggle('fr');
+    document.documentElement.lang = fr ? 'fr' : 'en';
+    try { localStorage.setItem('ctd-lang', fr ? 'fr' : 'en'); } catch (e) {}
+  });
+</script>
+</body>
+</html>

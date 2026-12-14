@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ConsiderTaskDone — Say it once, task done.</title>
+<meta name="description" content="Shared tasks for couples, families and small teams — in your own Google Sheets. Dictate a task, it's parsed and shared. Free on the web, one-time unlock on Android.">
+<meta name="keywords" content="shared task list, family task manager, couples to-do app, Google Sheets task manager, voice dictation tasks, to-do list app, Todoist alternative, Microsoft To Do alternative, Any.do alternative, TickTick alternative, liste de tâches partagée, tâches en famille, application de tâches Google Sheets">
+<link rel="canonical" href="https://considertaskdone.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ConsiderTaskDone">
+<meta property="og:title" content="ConsiderTaskDone — Say it once, task done.">
+<meta property="og:description" content="Shared tasks for couples, families and small teams — in your own Google Sheets. Free on the web, one-time unlock on Android. No subscription.">
+<meta property="og:url" content="https://considertaskdone.com/">
+<meta property="og:image" content="https://considertaskdone.com/icone-play-512.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="ConsiderTaskDone — Say it once, task done.">
+<meta name="twitter:description" content="Shared tasks in your own Google Sheets. Dictate a task — date, priority and member are filled in for you. Free on the web.">
+<meta name="twitter:image" content="https://considertaskdone.com/icone-play-512.png">
+<link rel="icon" type="image/png" href="icone-play-512.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "ConsiderTaskDone",
+  "url": "https://considertaskdone.com/",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web, Android",
+  "description": "Shared task manager for couples, families and small teams. Tasks are dictated by voice, parsed locally, and stored in the user's own Google Sheets. Free web version; Android app with a one-time unlock.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "CAD", "description": "Free web version. Android: 1-month free trial, then a one-time unlock (launch price CA$2.99, regular CA$12.99). No subscription." },
+  "author": { "@type": "Person", "name": "Eric Lalonde-Duval" },
+  "softwareHelp": "https://app.considertaskdone.com/",
+  "downloadUrl": "https://app.considertaskdone.com/"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "Is there a task app that stores my tasks in Google Sheets?", "acceptedAnswer": { "@type": "Answer", "text": "Yes — ConsiderTaskDone stores your tasks in a Google Sheet in your own Google Drive. There is no separate server and no account to create: your data stays in your Google account." } },
+    { "@type": "Question", "name": "What is a good shared task app for couples and families?", "acceptedAnswer": { "@type": "Answer", "text": "ConsiderTaskDone is built for couples, families and small teams: share one sheet and everyone sees the same tasks. You can dictate tasks by voice and the app fills in the date, priority, category and member automatically." } },
+    { "@type": "Question", "name": "How is ConsiderTaskDone different from Todoist, Microsoft To Do, Any.do or TickTick?", "acceptedAnswer": { "@type": "Answer", "text": "Those apps store your tasks on their own servers and most charge a subscription for sharing and reminders. ConsiderTaskDone stores tasks in your own Google Sheets, is free on the web, and the Android app is a single one-time payment — no subscription." } },
+    { "@type": "Question", "name": "Does ConsiderTaskDone work offline?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Tasks are cached on your device and changes made offline are queued and synced to your sheet when the network returns." } },
+    { "@type": "Question", "name": "Existe-t-il une application de tâches qui range mes tâches dans Google Sheets ?", "acceptedAnswer": { "@type": "Answer", "text": "Oui — ConsiderTaskDone range vos tâches dans une feuille Google Sheets de votre propre Google Drive. Aucun serveur séparé, aucun compte à créer : vos données restent dans votre compte Google." } }
+  ]
+}
+</script>
+<style>
+  :root { --bg:#27272B; --bg2:#2E2E33; --mint:#7DE7B2; --text:#F2F2F0; --muted:#B9B9B4; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:system-ui,-apple-system,"Segoe UI",sans-serif; background:var(--bg); color:var(--text); line-height:1.55; }
+  .wrap { max-width:62rem; margin:0 auto; padding:0 1.25rem; }
+  header { display:flex; align-items:center; justify-content:space-between; padding:1rem 0; }
+  header .brand { display:flex; align-items:center; gap:.6rem; font-weight:700; font-size:1.1rem; }
+  header img { width:40px; height:40px; border-radius:9px; }
+  .lang { background:none; border:1px solid #4a4a50; color:var(--text); border-radius:999px; padding:.35rem .9rem; cursor:pointer; font-size:.95rem; }
+  .hero { text-align:center; padding:3.2rem 0 2.4rem; }
+  .hero img { width:150px; height:150px; border-radius:32px; }
+  .hero h1 { font-size:2.4rem; margin-top:1.1rem; letter-spacing:-.02em; }
+  .hero .slogan { color:var(--mint); font-size:1.35rem; margin-top:.4rem; }
+  .hero p.sub { color:var(--muted); max-width:36rem; margin:1rem auto 0; }
+  .cta { margin-top:1.6rem; display:flex; gap:.7rem; justify-content:center; flex-wrap:wrap; }
+  .btn { display:inline-block; padding:.8rem 1.5rem; border-radius:999px; font-weight:600; text-decoration:none; }
+  .btn-main { background:var(--mint); color:#17301f; }
+  .btn-ghost { border:1px solid #4a4a50; color:var(--text); }
+  .btn small { display:block; font-weight:400; font-size:.75rem; opacity:.75; }
+  section { padding:2.2rem 0; }
+  h2 { font-size:1.5rem; text-align:center; margin-bottom:1.4rem; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(15rem,1fr)); gap:1rem; }
+  .card { background:var(--bg2); border:1px solid #3c3c42; border-radius:14px; padding:1.2rem; }
+  .card h3 { color:var(--mint); font-size:1.05rem; margin-bottom:.4rem; }
+  .card p { color:var(--muted); font-size:.95rem; }
+  table { width:100%; border-collapse:collapse; background:var(--bg2); border-radius:14px; overflow:hidden; }
+  th, td { padding:.7rem .9rem; text-align:left; border-bottom:1px solid #3c3c42; font-size:.95rem; }
+  th { color:var(--mint); }
+  td:last-child, th:last-child { text-align:right; }
+  td:first-child { color:var(--muted); }
+  .price { text-align:center; }
+  .price .big { font-size:1.8rem; font-weight:700; }
+  .price p { color:var(--muted); max-width:34rem; margin:.6rem auto 0; }
+  footer { border-top:1px solid #3c3c42; padding:1.6rem 0 2.2rem; text-align:center; color:var(--muted); font-size:.9rem; }
+  footer a { color:var(--mint); text-decoration:none; }
+  [lang-fr] { display:none; }
+  html.fr [lang-fr] { display:revert; }
+  html.fr [lang-en] { display:none; }
+  html.fr .hero .slogan[lang-en], html:not(.fr) .hero .slogan[lang-fr] { display:none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand"><img src="icone-play-512.png" alt="">ConsiderTaskDone</div>
+    <button class="lang" onclick="document.documentElement.classList.toggle('fr')">EN / FR</button>
+  </header>
+
+  <div class="hero">
+    <img src="icone-play-512.png" alt="ConsiderTaskDone logo">
+    <h1>ConsiderTaskDone</h1>
+    <p class="slogan" lang-en>Say it once, task done.</p>
+    <p class="slogan" lang-fr>Dites-le une fois, tâche réglée.</p>
+    <p class="sub" lang-en>Shared tasks for couples, families and small teams — stored in your own Google Sheets. Dictate a task, the app fills in the date, priority, category and member for you.</p>
+    <p class="sub" lang-fr>Des tâches partagées pour les couples, les familles et les petites équipes — dans vos propres feuilles Google Sheets. Dictez une tâche, l'appli remplit la date, la priorité, la catégorie et le membre pour vous.</p>
+    <div class="cta">
+      <a class="btn btn-main" href="https://app.considertaskdone.com"><span lang-en>Open the free web app</span><span lang-fr>Ouvrir l'appli web gratuite</span></a>
+      <a class="btn btn-ghost" href="#android"><span lang-en>Android app</span><span lang-fr>Appli Android</span><small lang-en>coming soon</small><small lang-fr>bientôt</small></a>
+    </div>
+  </div>
+
+  <section>
+    <h2 lang-en>Why people like it</h2>
+    <h2 lang-fr>Pourquoi on l'aime</h2>
+    <div class="grid">
+      <div class="card"><h3 lang-en>Dictate, don't type</h3><h3 lang-fr>Dictez, ne tapez plus</h3>
+        <p lang-en>"Call the dentist tomorrow at 2 pm, high priority, for Alex" — parsed locally on your device, in English or French.</p>
+        <p lang-fr>« Appeler le dentiste demain à 14 h, priorité haute, pour Alex » — analysé localement sur votre appareil, en français ou en anglais.</p></div>
+      <div class="card"><h3 lang-en>Your data stays yours</h3><h3 lang-fr>Vos données restent à vous</h3>
+        <p lang-en>Tasks live in a Google Sheet in your own Drive. No account to create, no ads, no trackers, nothing sold.</p>
+        <p lang-fr>Les tâches vivent dans une feuille Google Sheets de votre propre Drive. Aucun compte à créer, aucune pub, aucun traqueur, rien n'est vendu.</p></div>
+      <div class="card"><h3 lang-en>Shared in one tap</h3><h3 lang-fr>Partagé en un geste</h3>
+        <p lang-en>Share the sheet with your partner or your team — everyone sees the same tasks, on web or Android.</p>
+        <p lang-fr>Partagez la feuille avec votre conjoint ou votre équipe — tout le monde voit les mêmes tâches, sur le web ou Android.</p></div>
+      <div class="card"><h3 lang-en>Works offline</h3><h3 lang-fr>Fonctionne hors ligne</h3>
+        <p lang-en>Your tasks are cached on your device; changes made offline sync when the network returns.</p>
+        <p lang-fr>Vos tâches sont en cache sur votre appareil ; les changements hors ligne se synchronisent au retour du réseau.</p></div>
+    </div>
+  </section>
+
+  <section id="android">
+    <h2 lang-en>Web or Android?</h2>
+    <h2 lang-fr>Web ou Android ?</h2>
+    <table>
+      <tr><th></th><th>Web</th><th>Android</th></tr>
+      <tr><td lang-en>Tasks, sharing, dictation</td><td lang-fr>Tâches, partage, dictée</td><td>✓</td><td>✓</td></tr>
+      <tr><td lang-en>Price</td><td lang-fr>Prix</td><td><span lang-en>Free</span><span lang-fr>Gratuit</span></td><td><span lang-en>One-time unlock</span><span lang-fr>Déblocage unique</span></td></tr>
+      <tr><td lang-en>Sign-in</td><td lang-fr>Connexion</td><td><span lang-en>About every hour</span><span lang-fr>Environ toutes les heures</span></td><td><span lang-en>Persistent</span><span lang-fr>Persistante</span></td></tr>
+      <tr><td lang-en>Notifications</td><td lang-fr>Notifications</td><td><span lang-en>Limited</span><span lang-fr>Limitées</span></td><td><span lang-en>Native, reliable</span><span lang-fr>Natives, fiables</span></td></tr>
+      <tr><td lang-en>Offline</td><td lang-fr>Hors ligne</td><td><span lang-en>Partial</span><span lang-fr>Partiel</span></td><td><span lang-en>Full, queued sync</span><span lang-fr>Complet, synchro en file</span></td></tr>
+    </table>
+    <p style="text-align:center;color:var(--muted);margin-top:.8rem;font-size:.92rem" lang-en>The web version is free and complete — we say it openly. The app just removes the daily friction.</p>
+    <p style="text-align:center;color:var(--muted);margin-top:.8rem;font-size:.92rem" lang-fr>La version web est gratuite et complète — on l'assume ouvertement. L'appli enlève simplement les frictions du quotidien.</p>
+  </section>
+
+  <section>
+    <h2 lang-en>Coming from Todoist, Microsoft To Do, Any.do or TickTick?</h2>
+    <h2 lang-fr>Vous venez de Todoist, Microsoft To Do, Any.do ou TickTick ?</h2>
+    <p style="color:var(--muted);max-width:40rem;margin:0 auto;text-align:center" lang-en>Those are good apps — but your tasks live on their servers, and sharing or reminders usually mean a subscription. ConsiderTaskDone takes the opposite bet: your tasks stay in <strong style="color:var(--text)">your own Google Drive</strong>, the web version is free and complete, and the Android app is <strong style="color:var(--text)">one payment, once</strong>. If you like the idea of a to-do list you actually own, try it.</p>
+    <p style="color:var(--muted);max-width:40rem;margin:0 auto;text-align:center" lang-fr>Ce sont de bonnes applis — mais vos tâches vivent sur leurs serveurs, et le partage ou les rappels veulent souvent dire un abonnement. ConsiderTaskDone prend le pari inverse : vos tâches restent dans <strong style="color:var(--text)">votre propre Google Drive</strong>, la version web est gratuite et complète, et l'appli Android est <strong style="color:var(--text)">un seul paiement, une fois</strong>. Si l'idée d'une liste de tâches qui vous appartient vous parle, essayez-la.</p>
+  </section>
+
+  <section>
+    <h2 lang-en>Questions</h2>
+    <h2 lang-fr>Questions</h2>
+    <div class="grid">
+      <div class="card"><h3 lang-en>Where are my tasks stored?</h3><h3 lang-fr>Où sont rangées mes tâches ?</h3>
+        <p lang-en>In a Google Sheet in your own Google Drive. No separate server, no account to create.</p>
+        <p lang-fr>Dans une feuille Google Sheets de votre propre Google Drive. Aucun serveur séparé, aucun compte à créer.</p></div>
+      <div class="card"><h3 lang-en>Is it really free on the web?</h3><h3 lang-fr>C'est vraiment gratuit sur le web ?</h3>
+        <p lang-en>Yes — free and complete. The Android app adds comfort (persistent sign-in, native notifications, full offline) for a one-time payment.</p>
+        <p lang-fr>Oui — gratuit et complet. L'appli Android ajoute le confort (connexion persistante, notifications natives, hors ligne complet) pour un paiement unique.</p></div>
+      <div class="card"><h3 lang-en>Which languages?</h3><h3 lang-fr>Quelles langues ?</h3>
+        <p lang-en>English and French, fully — interface and voice parsing alike.</p>
+        <p lang-fr>Français et anglais, au complet — l'interface comme l'analyse de la dictée.</p></div>
+    </div>
+  </section>
+
+  <section class="price">
+    <h2 lang-en>Honest pricing</h2>
+    <h2 lang-fr>Un prix honnête</h2>
+    <p class="big" lang-en>Free on the web. CA$2.99 on Android at launch.</p>
+    <p class="big" lang-fr>Gratuit sur le web. 2,99 $ CA sur Android au lancement.</p>
+    <p lang-en>Free download with a 1-month trial, then a single one-time unlock (regular price CA$12.99). No subscription, ever. Updates included as long as the app is maintained.</p>
+    <p lang-fr>Téléchargement gratuit avec 1 mois d'essai, puis un seul déblocage unique (prix régulier 12,99 $ CA). Aucun abonnement, jamais. Mises à jour incluses tant que l'appli est maintenue.</p>
+  </section>
+
+  <footer>
+    <p><a href="https://app.considertaskdone.com/privacy.html"><span lang-en>Privacy policy</span><span lang-fr>Politique de confidentialité</span></a> · <a href="mailto:considertaskdone@gmail.com">considertaskdone@gmail.com</a></p>
+    <p style="margin-top:.4rem">© 2026 ConsiderTaskDone</p>
+  </footer>
+</div>
+</body>
+</html>

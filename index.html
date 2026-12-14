@@ -165,6 +165,15 @@
     * { transition: none !important; }
   }
 </style>
+<script>
+  (function () {
+    try {
+      var saved = localStorage.getItem('ctd-lang');
+      var fr = saved ? saved === 'fr' : (navigator.language || 'en').toLowerCase().indexOf('fr') === 0;
+      if (fr) { document.documentElement.classList.add('fr'); document.documentElement.lang = 'fr'; }
+    } catch (e) {}
+  })();
+</script>
 </head>
 <body>
 <div class="wrap">
@@ -285,6 +294,7 @@
   document.getElementById('langBtn').addEventListener('click', function () {
     var fr = document.documentElement.classList.toggle('fr');
     document.documentElement.lang = fr ? 'fr' : 'en';
+    try { localStorage.setItem('ctd-lang', fr ? 'fr' : 'en'); } catch (e) {}
   });
 </script>
 </body>

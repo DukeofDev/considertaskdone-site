@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#141518">
 <title>ConsiderTaskDone — Say it once, task done.</title>
 <meta name="description" content="Shared tasks for couples, families and small teams — in your own Google Sheets. Dictate a task, it's parsed and shared. Free on the web, one-time unlock on Android.">
 <meta name="keywords" content="shared task list, family task manager, couples to-do app, Google Sheets task manager, voice dictation tasks, to-do list app, Todoist alternative, Microsoft To Do alternative, Any.do alternative, TickTick alternative, liste de tâches partagée, tâches en famille, application de tâches Google Sheets">
@@ -73,6 +74,10 @@
   .wrap { max-width: var(--container-max); margin: 0 auto; padding: 0 20px; }
   @media (min-width: 600px) { .wrap { padding: 0 32px; } }
   a { transition: color var(--transition-fast); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+  .skip { position: absolute; left: -9999px; top: 0; background: var(--accent); color: #141518; padding: var(--space-3) var(--space-4); border-radius: 0 0 var(--radius-md) 0; font-weight: 600; z-index: 10; text-decoration: none; }
+  .skip:focus { left: 0; }
+  .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
   /* Header */
   header { height: 64px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--border); }
@@ -102,7 +107,6 @@
     .hero h1 { font-size: 48px; }
     .hero .slogan { font-size: 28px; }
     .hero p.sub { margin-left: 0; }
-    .hero-text { display: contents; }
     .hero-copy { grid-column: 1; }
     .hero-illus { order: 0; grid-column: 2; grid-row: 1; }
     .cta { order: 0; flex-direction: row; flex-wrap: wrap; }
@@ -132,8 +136,8 @@
   .comparison-table th, .comparison-table td { padding: 14px 20px; border-bottom: 1px solid var(--border); text-align: left; }
   .comparison-table thead { background: #232629; }
   .comparison-table thead th { color: var(--accent); font-weight: 600; }
-  .comparison-table tbody tr:last-child td { border-bottom: 0; }
-  .comparison-table td:first-child { color: var(--text-secondary); }
+  .comparison-table tbody tr:last-child td, .comparison-table tbody tr:last-child th { border-bottom: 0; }
+  .comparison-table td:first-child, .comparison-table th[scope="row"] { color: var(--text-secondary); text-align: left; }
   .comparison-table td.c, .comparison-table th.c { text-align: center; }
   .table-note { text-align: center; color: var(--text-secondary); margin-top: var(--space-4); font-size: 15px; }
 
@@ -176,6 +180,7 @@
 </script>
 </head>
 <body>
+<a class="skip" href="#contenu"><span lang-en>Skip to content</span><span lang-fr>Aller au contenu</span></a>
 <div class="wrap">
   <header>
     <a class="brand" href="/"><img src="icone-play-512.png" alt="">ConsiderTaskDone</a>
@@ -183,6 +188,7 @@
   </header>
 </div>
 
+<main id="contenu">
 <div class="hero">
   <div class="wrap">
     <div class="hero-inner">
@@ -205,8 +211,8 @@
 </div>
 
 <div class="wrap">
-  <section>
-    <h2 lang-en>Why people like it</h2>
+  <section aria-labelledby="titre-atouts">
+    <h2 id="titre-atouts" lang-en>Why people like it</h2>
     <h2 lang-fr>Pourquoi on l'aime</h2>
     <div class="grid grid-features">
       <div class="card card-feature">
@@ -236,32 +242,33 @@
     </div>
   </section>
 
-  <section id="android">
-    <h2 lang-en>Web or Android?</h2>
+  <section id="android" aria-labelledby="titre-comparatif">
+    <h2 id="titre-comparatif" lang-en>Web or Android?</h2>
     <h2 lang-fr>Web ou Android ?</h2>
     <table class="comparison-table">
-      <thead><tr><th></th><th class="c">Web</th><th class="c">Android</th></tr></thead>
+      <caption class="visually-hidden"><span lang-en>Comparison of the web and Android versions</span><span lang-fr>Comparaison des versions web et Android</span></caption>
+      <thead><tr><th scope="col"><span class="visually-hidden"><span lang-en>Feature</span><span lang-fr>Fonction</span></span></th><th class="c" scope="col">Web</th><th class="c" scope="col">Android</th></tr></thead>
       <tbody>
-      <tr><td lang-en>Tasks, sharing, dictation</td><td lang-fr>Tâches, partage, dictée</td><td class="c">✓</td><td class="c">✓</td></tr>
-      <tr><td lang-en>Price</td><td lang-fr>Prix</td><td class="c"><span lang-en>Free</span><span lang-fr>Gratuit</span></td><td class="c"><span lang-en>One-time unlock</span><span lang-fr>Déblocage unique</span></td></tr>
-      <tr><td lang-en>Sign-in</td><td lang-fr>Connexion</td><td class="c"><span lang-en>About every hour</span><span lang-fr>Environ toutes les heures</span></td><td class="c"><span lang-en>Persistent</span><span lang-fr>Persistante</span></td></tr>
-      <tr><td lang-en>Notifications</td><td lang-fr>Notifications</td><td class="c"><span lang-en>Limited</span><span lang-fr>Limitées</span></td><td class="c"><span lang-en>Native, reliable</span><span lang-fr>Natives, fiables</span></td></tr>
-      <tr><td lang-en>Offline</td><td lang-fr>Hors ligne</td><td class="c"><span lang-en>Partial</span><span lang-fr>Partiel</span></td><td class="c"><span lang-en>Full, queued sync</span><span lang-fr>Complet, synchro en file</span></td></tr>
+      <tr><th scope="row" style="font-weight:400" lang-en>Tasks, sharing, dictation</th><th scope="row" style="font-weight:400" lang-fr>Tâches, partage, dictée</th><td class="c">✓</td><td class="c">✓</td></tr>
+      <tr><th scope="row" style="font-weight:400" lang-en>Price</th><th scope="row" style="font-weight:400" lang-fr>Prix</th><td class="c"><span lang-en>Free</span><span lang-fr>Gratuit</span></td><td class="c"><span lang-en>One-time unlock</span><span lang-fr>Déblocage unique</span></td></tr>
+      <tr><th scope="row" style="font-weight:400" lang-en>Sign-in</th><th scope="row" style="font-weight:400" lang-fr>Connexion</th><td class="c"><span lang-en>About every hour</span><span lang-fr>Environ toutes les heures</span></td><td class="c"><span lang-en>Persistent</span><span lang-fr>Persistante</span></td></tr>
+      <tr><th scope="row" style="font-weight:400" lang-en>Notifications</th><th scope="row" style="font-weight:400" lang-fr>Notifications</th><td class="c"><span lang-en>Limited</span><span lang-fr>Limitées</span></td><td class="c"><span lang-en>Native, reliable</span><span lang-fr>Natives, fiables</span></td></tr>
+      <tr><th scope="row" style="font-weight:400" lang-en>Offline</th><th scope="row" style="font-weight:400" lang-fr>Hors ligne</th><td class="c"><span lang-en>Partial</span><span lang-fr>Partiel</span></td><td class="c"><span lang-en>Full, queued sync</span><span lang-fr>Complet, synchro en file</span></td></tr>
       </tbody>
     </table>
     <p class="table-note" lang-en>The web version is free and complete — we say it openly. The app just removes the daily friction.</p>
     <p class="table-note" lang-fr>La version web est gratuite et complète — on l'assume ouvertement. L'appli enlève simplement les frictions du quotidien.</p>
   </section>
 
-  <section>
-    <h2 lang-en>Coming from Todoist, Microsoft To Do, Any.do or TickTick?</h2>
+  <section aria-labelledby="titre-concurrents">
+    <h2 id="titre-concurrents" lang-en>Coming from Todoist, Microsoft To Do, Any.do or TickTick?</h2>
     <h2 lang-fr>Vous venez de Todoist, Microsoft To Do, Any.do ou TickTick ?</h2>
     <p class="from-apps" lang-en>Those are good apps — but your tasks live on their servers, and sharing or reminders usually mean a subscription. ConsiderTaskDone takes the opposite bet: your tasks stay in <strong>your own Google Drive</strong>, the web version is free and complete, and the Android app is <strong>one payment, once</strong>. If you like the idea of a to-do list you actually own, try it.</p>
     <p class="from-apps" lang-fr>Ce sont de bonnes applis — mais vos tâches vivent sur leurs serveurs, et le partage ou les rappels veulent souvent dire un abonnement. ConsiderTaskDone prend le pari inverse : vos tâches restent dans <strong>votre propre Google Drive</strong>, la version web est gratuite et complète, et l'appli Android est <strong>un seul paiement, une fois</strong>. Si l'idée d'une liste de tâches qui vous appartient vous parle, essayez-la.</p>
   </section>
 
-  <section>
-    <h2 lang-en>Questions</h2>
+  <section aria-labelledby="titre-questions">
+    <h2 id="titre-questions" lang-en>Questions</h2>
     <h2 lang-fr>Questions</h2>
     <div class="grid grid-questions">
       <div class="card"><h3 lang-en>Where are my tasks stored?</h3><h3 lang-fr>Où sont rangées mes tâches ?</h3>
@@ -276,8 +283,8 @@
     </div>
   </section>
 
-  <section class="price">
-    <h2 lang-en>Honest pricing</h2>
+  <section class="price" aria-labelledby="titre-prix">
+    <h2 id="titre-prix" lang-en>Honest pricing</h2>
     <h2 lang-fr>Un prix honnête</h2>
     <p class="big" lang-en>Free on the web. <span class="amount">CA$2.99</span> on Android at launch.</p>
     <p class="big" lang-fr>Gratuit sur le web. <span class="amount">2,99 $ CA</span> sur Android au lancement.</p>
@@ -285,6 +292,8 @@
     <p class="desc" lang-fr>Téléchargement gratuit avec 1 mois d'essai, puis un seul déblocage unique (prix régulier 12,99 $ CA). Aucun abonnement, jamais. Mises à jour incluses tant que l'appli est maintenue.</p>
   </section>
 
+</main>
+<div class="wrap">
   <footer>
     <p><a href="https://app.considertaskdone.com/privacy.html"><span lang-en>Privacy policy</span><span lang-fr>Politique de confidentialité</span></a> · <a href="mailto:considertaskdone@gmail.com">considertaskdone@gmail.com</a></p>
     <p class="copy">© 2026 ConsiderTaskDone</p>

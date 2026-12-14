@@ -49,16 +49,16 @@
 <style>
   :root {
     color-scheme: dark;
-    --accent: #60E8B1;
-    --accent-hover: #7CF2C3;
-    --accent-muted: #123D30;
-    --background: #101419;
-    --surface: #1B2228;
-    --surface-secondary: #151B20;
-    --border: #2A333B;
-    --text-primary: #F5F7F8;
-    --text-secondary: #B5BDC5;
-    --text-muted: #89939D;
+    --accent: #7FE4B3;
+    --accent-hover: #A5F0CD;
+    --accent-muted: #173D2C;
+    --background: #141518;
+    --surface: #222428;
+    --surface-secondary: #1C1F22;
+    --border: #2E3237;
+    --text-primary: #F5F5F5;
+    --text-secondary: #B8BCC0;
+    --text-muted: #8A8F94;
     --font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
     --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px;
     --space-5: 24px; --space-6: 32px; --space-7: 48px; --space-8: 64px; --space-9: 80px;
@@ -82,7 +82,7 @@
   .lang:hover { border-color: var(--accent); color: var(--accent); }
 
   /* Hero */
-  .hero { position: relative; isolation: isolate; overflow: hidden; background: radial-gradient(ellipse at 80% 45%, rgba(36,170,115,.16), transparent 55%); }
+  .hero { position: relative; isolation: isolate; overflow: hidden; background: radial-gradient(ellipse at 80% 45%, rgba(127,228,179,.13), transparent 55%); }
   .hero-inner { display: grid; grid-template-columns: 1fr; gap: var(--space-6); align-items: center; padding: var(--space-7) 0 var(--space-8); text-align: center; }
   .hero h1 { font-size: 32px; line-height: 1.15; letter-spacing: -.02em; font-weight: 800; }
   .hero .slogan { color: var(--accent); font-size: 22px; font-weight: 600; margin-top: var(--space-2); }
@@ -92,9 +92,9 @@
   .cta { order: 5; margin-top: var(--space-5); display: flex; flex-direction: column; gap: var(--space-3); }
   .btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2); min-height: 52px; padding: var(--space-3) var(--space-5); border-radius: var(--radius-pill); font-weight: 600; font-size: 16px; text-decoration: none; transition: background var(--transition-fast), border-color var(--transition-fast), color var(--transition-fast); }
   .btn svg { flex: none; }
-  .btn-main { background: var(--accent); color: #101419; }
+  .btn-main { background: var(--accent); color: #141518; }
   .btn-main:hover { background: var(--accent-hover); }
-  .btn-ghost { background: transparent; border: 1px solid rgba(96,232,177,.35); color: var(--text-primary); }
+  .btn-ghost { background: transparent; border: 1px solid rgba(127,228,179,.35); color: var(--text-primary); }
   .btn-ghost:hover { border-color: var(--accent); }
   .btn .sub2 { display: block; font-weight: 400; font-size: 12px; opacity: .75; line-height: 1.3; text-align: left; }
   @media (min-width: 900px) {
@@ -119,7 +119,7 @@
   @media (min-width: 600px) { .grid-features { grid-template-columns: 1fr 1fr; } }
   @media (min-width: 900px) { .grid-questions { grid-template-columns: repeat(3, 1fr); } }
   .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: var(--space-5); transition: border-color var(--transition-normal); }
-  .card:hover { border-color: #3A454F; }
+  .card:hover { border-color: #3A3F45; }
   .card-feature { display: flex; gap: var(--space-4); }
   .card-feature .icon { flex: none; color: var(--accent); }
   .card-feature .icon svg { width: 30px; height: 30px; display: block; }
@@ -130,7 +130,7 @@
   /* Comparison table */
   .comparison-table { width: 100%; border-collapse: separate; border-spacing: 0; border: 1px solid var(--border); border-radius: var(--radius-lg); overflow: hidden; background: var(--surface-secondary); font-size: 15px; }
   .comparison-table th, .comparison-table td { padding: 14px 20px; border-bottom: 1px solid var(--border); text-align: left; }
-  .comparison-table thead { background: #20292F; }
+  .comparison-table thead { background: #232629; }
   .comparison-table thead th { color: var(--accent); font-weight: 600; }
   .comparison-table tbody tr:last-child td { border-bottom: 0; }
   .comparison-table td:first-child { color: var(--text-secondary); }

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Become a tester — ConsiderTaskDone</title>
+<meta name="description" content="Help launch ConsiderTaskDone: join the closed test, install the app, keep it 14 days. Aidez au lancement de ConsiderTaskDone : devenez testeur.">
+<style>
+  :root{ --bg:#141518; --surface:#1C1F22; --card:#222428; --primary:#7FE4B3; --text:#F5F5F5; --muted:#B9BDC4; }
+  *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.55}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 18px 56px}
+  header{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+  .brand{font-weight:700;letter-spacing:.2px} .brand span{color:var(--primary)}
+  .lang button{background:var(--surface);color:var(--text);border:1px solid #33373c;border-radius:999px;padding:6px 14px;cursor:pointer;font-size:.9rem}
+  .lang button.active{background:var(--primary);color:#10241a;border-color:var(--primary);font-weight:700}
+  h1{font-size:1.9rem;line-height:1.2;margin:18px 0 8px}
+  h2{font-size:1.25rem;margin:30px 0 10px}
+  p{color:var(--muted)} p strong, li strong{color:var(--text)}
+  .card{background:var(--card);border-radius:16px;padding:20px;margin:16px 0}
+  ol.steps{counter-reset:step;list-style:none;padding:0;margin:0}
+  ol.steps li{counter-increment:step;position:relative;padding:14px 0 14px 56px;border-bottom:1px solid #2c2f33}
+  ol.steps li:last-child{border-bottom:none}
+  ol.steps li::before{content:counter(step);position:absolute;left:0;top:12px;width:38px;height:38px;border-radius:50%;background:var(--primary);color:#10241a;font-weight:800;display:flex;align-items:center;justify-content:center}
+  .btn{display:inline-block;background:var(--primary);color:#10241a;font-weight:700;text-decoration:none;padding:12px 20px;border-radius:12px;margin-top:10px}
+  .btn.secondary{background:var(--surface);color:var(--text);border:1px solid #3a3e43}
+  .note{background:var(--surface);border-left:4px solid var(--primary);border-radius:8px;padding:12px 16px;margin:16px 0;color:var(--muted)}
+  footer{margin-top:40px;color:var(--muted);font-size:.9rem}
+  a{color:var(--primary)}
+  [hidden]{display:none !important}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">Consider<span>Task</span>Done</div>
+    <div class="lang">
+      <button id="btn-en" type="button">EN</button>
+      <button id="btn-fr" type="button">FR</button>
+    </div>
+  </header>
+
+  <!-- ============ ENGLISH ============ -->
+  <main id="content-en">
+    <h1>Help launch ConsiderTaskDone 🚀</h1>
+    <p>ConsiderTaskDone is a shared task app for families and small teams — say a task out loud, and it's on everyone's board. Before Google lets a brand-new app go public, it must be tested by <strong>at least 12 people for 14 days</strong>. That's where you come in.</p>
+
+    <div class="note">🎁 <strong>Your reward:</strong> stay the full 14 days and the full unlock is on us — at launch, we'll send you a promo code for the complete unlock (regularly CA$12.99). Free, yours for life.</div>
+
+    <h2>How it works — 4 steps, about 3 minutes</h2>
+    <div class="card">
+      <ol class="steps">
+        <li><strong>Join the testers group.</strong> Use the Google account that's on your Android phone.
+          <br><a class="btn" href="https://groups.google.com/g/considertaskdone-testeurs" target="_blank" rel="noopener">Step 1 — Join the group</a></li>
+        <li><strong>Become a tester.</strong> Open the test page and tap “Become a tester”.
+          <br><a class="btn" href="https://play.google.com/apps/testing/com.considertaskdone.app" target="_blank" rel="noopener">Step 2 — Become a tester</a></li>
+        <li><strong>Install the app</strong> from Google Play, right from that same page.</li>
+        <li><strong>Keep it installed for 14 days</strong> and open it now and then. That's it — you're helping for real.</li>
+      </ol>
+    </div>
+
+    <div class="note"><strong>Not available yet?</strong> If Google Play says the app isn't available, Google is still finishing its review — just try again tomorrow. Your 14 days start when you install.</div>
+
+    <h2>Good to know</h2>
+    <div class="card">
+      <p>✅ <strong>Free.</strong> Testing costs nothing, and testers are never charged.<br>
+      🔒 <strong>Private by design.</strong> Your tasks live in <em>your own</em> Google Sheets — nothing passes through our servers, and there are no ads or trackers.<br>
+      📱 <strong>You need</strong> an Android phone with a Google account.<br>
+      🚪 <strong>Leaving early?</strong> You can opt out anytime, but your 14 days restart from zero if you rejoin — staying the full 14 days is what counts.</p>
+    </div>
+
+    <h2>What am I testing, exactly?</h2>
+    <p>Shared task boards synced with Google Sheets, voice dictation to add tasks hands-free, a home-screen widget, and reminders. <a href="https://considertaskdone.com">See the app →</a></p>
+
+    <footer>Questions? <a href="mailto:considertaskdone@gmail.com">considertaskdone@gmail.com</a> — Thank you for helping a small independent app get its start. 💚</footer>
+  </main>
+
+  <!-- ============ FRANÇAIS ============ -->
+  <main id="content-fr" hidden>
+    <h1>Aidez au lancement de ConsiderTaskDone 🚀</h1>
+    <p>ConsiderTaskDone est une appli de tâches partagées pour les familles et les petites équipes — dictez une tâche, et elle apparaît au tableau de tout le monde. Avant de laisser une toute nouvelle appli sortir publiquement, Google exige qu'elle soit testée par <strong>au moins 12 personnes pendant 14 jours</strong>. C'est là que vous entrez en jeu.</p>
+
+    <div class="note">🎁 <strong>Votre récompense :</strong> restez les 14 jours complets et le déblocage complet est à nous — au lancement, nous vous enverrons un code promotionnel pour le déblocage complet (valeur de 12,99 $ CA). Gratuit, à vie.</div>
+
+    <h2>Comment ça fonctionne — 4 étapes, environ 3 minutes</h2>
+    <div class="card">
+      <ol class="steps">
+        <li><strong>Rejoignez le groupe des testeurs.</strong> Utilisez le compte Google de votre téléphone Android.
+          <br><a class="btn" href="https://groups.google.com/g/considertaskdone-testeurs" target="_blank" rel="noopener">Étape 1 — Rejoindre le groupe</a></li>
+        <li><strong>Devenez testeur.</strong> Ouvrez la page du test et touchez « Devenir testeur ».
+          <br><a class="btn" href="https://play.google.com/apps/testing/com.considertaskdone.app" target="_blank" rel="noopener">Étape 2 — Devenir testeur</a></li>
+        <li><strong>Installez l'appli</strong> depuis Google Play, à partir de cette même page.</li>
+        <li><strong>Gardez-la installée 14 jours</strong> et ouvrez-la de temps en temps. C'est tout — et ça aide pour vrai.</li>
+      </ol>
+    </div>
+
+    <div class="note"><strong>Pas encore disponible ?</strong> Si Google Play dit que l'appli n'est pas disponible, c'est que Google termine encore sa vérification — réessayez demain. Vos 14 jours commencent à l'installation.</div>
+
+    <h2>Bon à savoir</h2>
+    <div class="card">
+      <p>✅ <strong>Gratuit.</strong> Le test ne coûte rien, et les testeurs ne paient jamais rien.<br>
+      🔒 <strong>Privé par conception.</strong> Vos tâches vivent dans <em>vos propres</em> feuilles Google — rien ne passe par nos serveurs, aucune pub, aucun traqueur.<br>
+      📱 <strong>Il vous faut</strong> un téléphone Android avec un compte Google.<br>
+      🚪 <strong>Vous partez avant la fin ?</strong> Vous pouvez vous retirer en tout temps, mais vos 14 jours repartent à zéro si vous revenez — c'est de rester les 14 jours complets qui compte.</p>
+    </div>
+
+    <h2>Qu'est-ce que je teste, au juste ?</h2>
+    <p>Des tableaux de tâches partagés synchronisés avec Google Sheets, la dictée vocale pour ajouter des tâches sans les mains, un widget d'écran d'accueil et des rappels. <a href="https://considertaskdone.com">Voir l'appli →</a></p>
+
+    <footer>Des questions ? <a href="mailto:considertaskdone@gmail.com">considertaskdone@gmail.com</a> — Merci d'aider une petite appli indépendante à prendre son envol. 💚</footer>
+  </main>
+</div>
+<script>
+  function setLang(l){
+    document.getElementById('content-en').hidden = (l!=='en');
+    document.getElementById('content-fr').hidden = (l!=='fr');
+    document.getElementById('btn-en').classList.toggle('active', l==='en');
+    document.getElementById('btn-fr').classList.toggle('active', l==='fr');
+    document.documentElement.lang = l;
+    try{ localStorage.setItem('ctd-lang', l); }catch(e){}
+  }
+  var saved=null; try{ saved=localStorage.getItem('ctd-lang'); }catch(e){}
+  var initial = saved || ((navigator.language||'en').toLowerCase().indexOf('fr')===0 ? 'fr' : 'en');
+  setLang(initial);
+  document.getElementById('btn-en').addEventListener('click', function(){ setLang('en'); });
+  document.getElementById('btn-fr').addEventListener('click', function(){ setLang('fr'); });
+</script>
+</body>
+</html>

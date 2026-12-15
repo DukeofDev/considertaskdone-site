@@ -191,8 +191,8 @@
   (function () {
     try {
       var saved = localStorage.getItem('ctd-lang');
-      var fr = saved ? saved === 'fr' : true;
-      if (fr) { document.documentElement.classList.add('fr'); document.documentElement.lang = 'fr'; }
+      if (saved === 'en') { window.location.replace('/'); }
+      else { document.documentElement.classList.add('fr'); document.documentElement.lang = 'fr'; }
     } catch (e) { document.documentElement.classList.add('fr'); }
   })();
 </script>
@@ -379,9 +379,8 @@
 </div>
 <script>
   document.getElementById('langBtn').addEventListener('click', function () {
-    var fr = document.documentElement.classList.toggle('fr');
-    document.documentElement.lang = fr ? 'fr' : 'en';
-    try { localStorage.setItem('ctd-lang', fr ? 'fr' : 'en'); } catch (e) {}
+    try { localStorage.setItem('ctd-lang', 'en'); } catch (e) {}
+    window.location.href = '/';
   });
 </script>
 </body>

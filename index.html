@@ -189,7 +189,7 @@
     try {
       var saved = localStorage.getItem('ctd-lang');
       var fr = saved ? saved === 'fr' : (navigator.language || 'en').toLowerCase().indexOf('fr') === 0;
-      if (fr) { document.documentElement.classList.add('fr'); document.documentElement.lang = 'fr'; }
+      if (fr) { window.location.replace('/fr/'); }
     } catch (e) {}
   })();
 </script>
@@ -376,9 +376,8 @@
 </div>
 <script>
   document.getElementById('langBtn').addEventListener('click', function () {
-    var fr = document.documentElement.classList.toggle('fr');
-    document.documentElement.lang = fr ? 'fr' : 'en';
-    try { localStorage.setItem('ctd-lang', fr ? 'fr' : 'en'); } catch (e) {}
+    try { localStorage.setItem('ctd-lang', 'fr'); } catch (e) {}
+    window.location.href = '/fr/';
   });
 </script>
 </body>

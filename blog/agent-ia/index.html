@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your AI agent can track your tasks and appointments — if it can see them — ConsiderTaskDone</title>
+<meta name="description" content="AI agents are everywhere, but they can't see inside your apps. Keep your tasks in your own Google Sheet and your agent can read, add and follow them — setup in about 10 minutes, with copy-paste prompts. Ton agent IA peut suivre tes tâches et tes rendez-vous s'il peut les voir : configuration en 10 minutes, avec des prompts prêts à copier.">
+<style>
+  :root{ --bg:#141518; --surface:#1C1F22; --card:#222428; --primary:#7FE4B3; --text:#F5F5F5; --muted:#B9BDC4; }
+  *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.6}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 18px 56px}
+  header{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+  .brand{font-weight:700;color:var(--text);text-decoration:none} .brand span{color:var(--primary)}
+  nav{display:flex;gap:18px} nav a{color:var(--text);text-decoration:none;opacity:.85;font-size:.95rem} nav a:hover{opacity:1;text-decoration:underline}
+  .lang button{background:var(--surface);color:var(--text);border:1px solid #33373c;border-radius:999px;padding:6px 14px;cursor:pointer;font-size:.9rem}
+  .lang button.active{background:var(--primary);color:#10241a;border-color:var(--primary);font-weight:700}
+  h1{font-size:1.9rem;line-height:1.25;margin:26px 0 10px} h2{font-size:1.3rem;margin:30px 0 8px}
+  p, li{color:var(--muted)} p strong, li strong{color:var(--text)}
+  .meta{color:var(--muted);font-size:.9rem;margin-bottom:8px}
+  .card{background:var(--card);border-radius:16px;padding:20px;margin:16px 0;display:block;text-decoration:none}
+  .card h2{margin-top:0;color:var(--text)} .card p{margin-bottom:0}
+  .cta{background:var(--surface);border-left:4px solid var(--primary);border-radius:8px;padding:14px 18px;margin:30px 0}
+  .btn{display:inline-block;background:var(--primary);color:#10241a;font-weight:700;text-decoration:none;padding:11px 18px;border-radius:12px;margin-top:8px}
+  .prompt{background:var(--surface);border:1px solid #33373c;border-radius:12px;padding:14px 18px;margin:12px 0;font-size:.95rem}
+  .prompt p{margin:6px 0;color:var(--text)}
+  footer{margin-top:44px;color:var(--muted);font-size:.9rem}
+  a{color:var(--primary)} [hidden]{display:none !important}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Your AI agent can track your tasks and appointments — if it can see them","author":{"@type":"Organization","name":"ConsiderTaskDone"},"datePublished":"2026-12-15","inLanguage":["en","fr"]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="/">Consider<span>Task</span>Done</a>
+    <nav><a href="/"><span data-en>Home</span><span data-fr>Accueil</span></a><a href="/blog/"><span data-en>Blog</span><span data-fr>Blogue</span></a><a href="/ClosedTest/"><span data-en>Become a tester</span><span data-fr>Devenir testeur</span></a></nav>
+    <div class="lang"><button id="btn-en" type="button">EN</button> <button id="btn-fr" type="button">FR</button></div>
+  </header>
+  <main>
+  <article data-en>
+    <h1>Your AI agent can track your tasks and appointments — if it can see them</h1>
+    <p class="meta">December 15, 2026 · Guide</p>
+    <p>AI agents are having a moment. Everyone is setting one up to "run their life" — and hitting the same wall within a week: <strong>the agent can't see inside your apps.</strong> Your to-do app is a closed box. Your calendar is another one. The agent ends up managing a copy of your life that drifts out of date.</p>
+    <p>There is a simple fix, and it's boring in the best way: <strong>keep your tasks in a file your agent can actually read and write — your own Google Sheet.</strong></p>
+    <p>That's how ConsiderTaskDone works. The app is a friendly face on top of a Google Sheet that lives in <em>your</em> Drive. And because the data is yours, in an open format, an AI assistant with Google access can follow your tasks and appointments directly — no API key, no plugin, no export-import dance.</p>
+    <h2>The setup (about 10 minutes)</h2>
+    <p><strong>1. Put your tasks in a sheet-backed list.</strong> Use an app that stores tasks in your Google Sheet (that's ConsiderTaskDone's whole design), with clear columns: task, who it's for, due date, status, reminder.</p>
+    <p><strong>2. Connect your assistant to Google.</strong> Give your AI assistant access to Google Drive/Sheets. Every major assistant offers this as a built-in connection — it's a sign-in, not a developer project.</p>
+    <p><strong>3. Hand the agent the sheet and the rules.</strong> This is the part people skip. Paste the setup prompt below, fill in your sheet's name, and your agent knows where your tasks live and how to write them.</p>
+    <h2>Copy-paste prompts to get started</h2>
+    <p><strong>The setup prompt (once):</strong></p>
+    <div class="prompt">
+      <p>You are my task assistant. My tasks and appointments live in a Google Sheet named "[YourSheetName]", in the "Tasks" tab. The columns are: ID, Task, Description, Assigned to, Due date, Status (To do / In progress / Done / Cancelled), Recurring, Frequency, Created on, Created by, Reminder, Reminder timing, Type (Task or Appointment), Place, Priority, Duration, Category, Done on, Link, Participants, Recurrence end. When I dictate a task, add a row and confirm exactly what you added. Never delete a row — mark it Cancelled instead.</p>
+      <p>Structure rules — read these before writing anything: the "Schéma" tab describes the columns and the allowed values; read it first, and never modify it. Never rename the "Tasks" tab; never rename, reorder, add or delete a column; never touch the header row. Only add or update data rows, using exactly the allowed values from the Schéma and the date format YYYY-MM-DD HH:MM. IDs follow the T-001 format and are never reused. If a request would change the structure, stop and ask me instead of doing it.</p>
+    </div>
+    <p><strong>The morning brief:</strong></p>
+    <div class="prompt"><p>Every morning, read my task sheet and give me, in under 10 lines: today's appointments, tasks due today, anything overdue, and anything due in the next 3 days that needs preparation.</p></div>
+    <p><strong>Voice capture, all day:</strong></p>
+    <div class="prompt"><p>Add this to my sheet: [task you dictate]. Assign it to [name], due [date and time], with a reminder [one day before / that morning].</p></div>
+    <p><strong>The weekly review:</strong></p>
+    <div class="prompt"><p>Look at my task sheet: what got done this week, what's overdue, and what should be moved, dropped, or split into something smaller?</p></div>
+    <p><strong>The follow-up:</strong></p>
+    <div class="prompt"><p>Watch this task: if it isn't marked Done by [date], bring it back to me that morning.</p></div>
+    <h2>What this looks like in real life</h2>
+    <p><em>The examples below are fictional — but each one is something a sheet-connected agent genuinely does.</em></p>
+    <ul>
+      <li><strong>The 7 a.m. brief.</strong> While the coffee brews, Maya gets one short message: "Dentist for Noah at 2:30 (leave by 1:50). Two tasks due today. One form is 3 days overdue — want me to reschedule it?" Her list lives in a Sheet; her agent just read it.</li>
+      <li><strong>The car capture.</strong> Driving home, she dictates: "Thursday, call the clinic about Noah's blood test, remind me that morning." The row is in the sheet before she's parked — and it shows up in the app her partner uses, because it's the same sheet.</li>
+      <li><strong>The appointment that doesn't get forgotten.</strong> A specialist appointment booked 6 weeks out becomes a row with a reminder 1 week before — long enough to arrange time off, not the night before.</li>
+      <li><strong>Two adults, one list, no nagging.</strong> Her partner sees the same tasks in the app. The agent assigns new captures to whoever has the lighter week — the sheet is shared, so nobody maintains a private copy.</li>
+      <li><strong>The overdue nudge.</strong> A task that slips doesn't disappear. It resurfaces in the brief until it's done, moved, or deliberately cancelled.</li>
+    </ul>
+    <h2>Honest limits</h2>
+    <ul>
+      <li>This depends on your assistant having Google Sheets/Drive access — not every agent does, and the quality of the setup varies.</li>
+      <li>Your agent sees only the sheets you connect. Nothing else in your Drive is its business, and you can revoke access anytime — the data stays yours either way.</li>
+      <li>An agent can misread a dictated date or a name. For anything important, glance at the row it added — the same advice as for a human assistant's first week.</li>
+      <li>The agent follows your list; it doesn't replace the list. A clear sheet in, a clear brief out.</li>
+    </ul>
+    <h2>Try it</h2>
+    <p>ConsiderTaskDone is free on the web, forever — your tasks in your Google Sheet, ready for you <em>and</em> for your agent.</p>
+    <div class="cta"><p><strong>ConsiderTaskDone</strong> — shared tasks that live in your own Google Sheets, captured by voice, with reminders by calendar and phone notification. Free on the web, designed in Québec, Canada.</p>
+    <a class="btn" href="https://app.considertaskdone.com">Try the free web app</a></div>
+    <p><em>Say it once, task done.</em></p>
+  </article>
+  <article data-fr>
+    <h1>Ton agent IA peut suivre tes tâches et tes rendez-vous — s'il peut les voir</h1>
+    <p class="meta">15 décembre 2026 · Guide</p>
+    <p>Les agents IA sont partout en ce moment. Tout le monde s'en configure un pour « gérer sa vie » — et frappe le même mur en moins d'une semaine : <strong>l'agent ne voit pas dans tes applications.</strong> Ton appli de tâches est une boîte fermée. Ton calendrier en est une autre. L'agent finit par gérer une copie de ta vie, qui se désynchronise.</p>
+    <p>La solution est simple, et ennuyeuse dans le meilleur sens : <strong>garde tes tâches dans un fichier que ton agent peut réellement lire et écrire — ta propre feuille Google.</strong></p>
+    <p>C'est comme ça que ConsiderTaskDone fonctionne. L'application est une interface conviviale par-dessus une feuille Google qui vit dans <em>ton</em> Drive. Et parce que les données sont à toi, dans un format ouvert, un assistant IA avec accès à Google peut suivre tes tâches et tes rendez-vous directement — sans clé API, sans module à installer, sans export-import.</p>
+    <h2>La configuration (environ 10 minutes)</h2>
+    <p><strong>1. Mets tes tâches dans une liste adossée à une feuille.</strong> Utilise une appli qui range les tâches dans ta feuille Google (c'est tout le principe de ConsiderTaskDone), avec des colonnes claires : tâche, personne assignée, échéance, statut, rappel.</p>
+    <p><strong>2. Connecte ton assistant à Google.</strong> Donne à ton assistant IA l'accès à Google Drive/Sheets. Tous les grands assistants offrent cette connexion intégrée — c'est une connexion de compte, pas un projet de développeur.</p>
+    <p><strong>3. Donne à l'agent la feuille et les règles.</strong> C'est l'étape que tout le monde saute. Colle le prompt de configuration ci-dessous, mets le nom de ta feuille, et ton agent sait où vivent tes tâches et comment les écrire.</p>
+    <h2>Des prompts prêts à copier</h2>
+    <p><strong>Le prompt de configuration (une seule fois) :</strong></p>
+    <div class="prompt">
+      <p>Tu es mon assistant de tâches. Mes tâches et rendez-vous vivent dans une feuille Google nommée « [NomDeTaFeuille] », onglet « Tâches ». Les colonnes sont : ID, Tâche, Description, Assigné à, Échéance, Statut (À faire / En cours / Fait / Annulé), Récurrente ?, Fréquence, Date de création, Créé par, Rappel ?, Fréquence du rappel, Type (Tâche ou Rendez-vous), Lieu, Priorité, Durée estimée, Catégorie, Terminé le, Lien, Participants, Fin de récurrence. Quand je te dicte une tâche, ajoute une ligne et confirme exactement ce que tu as ajouté. Ne supprime jamais une ligne — mets-la à Annulé à la place.</p>
+      <p>Règles de structure — à lire avant d'écrire quoi que ce soit : l'onglet « Schéma » décrit les colonnes et les valeurs permises ; lis-le d'abord, et ne le modifie jamais. Ne renomme jamais l'onglet « Tâches » ; ne renomme, ne déplace, n'ajoute et ne supprime aucune colonne ; ne touche jamais à la ligne d'en-têtes. Ajoute ou mets à jour seulement des lignes de données, avec exactement les valeurs permises du Schéma et le format de date AAAA-MM-JJ HH:MM. Les ID suivent le format T-001 et ne sont jamais réutilisés. Si une demande changerait la structure, arrête et demande-moi au lieu de la faire.</p>
+    </div>
+    <p><strong>Le brief du matin :</strong></p>
+    <div class="prompt"><p>Chaque matin, lis ma feuille de tâches et donne-moi, en moins de 10 lignes : les rendez-vous du jour, les tâches dues aujourd'hui, ce qui est en retard, et ce qui arrive dans les 3 prochains jours et demande une préparation.</p></div>
+    <p><strong>La capture à la voix, toute la journée :</strong></p>
+    <div class="prompt"><p>Ajoute ceci à ma feuille : [la tâche dictée]. Assigne-la à [nom], pour le [date et heure], avec un rappel [la veille / le matin même].</p></div>
+    <p><strong>La revue de la semaine :</strong></p>
+    <div class="prompt"><p>Regarde ma feuille de tâches : qu'est-ce qui a été fait cette semaine, qu'est-ce qui est en retard, et qu'est-ce qui devrait être déplacé, abandonné ou découpé en plus petit ?</p></div>
+    <p><strong>Le suivi :</strong></p>
+    <div class="prompt"><p>Surveille cette tâche : si elle n'est pas marquée Fait le [date], ramène-la-moi ce matin-là.</p></div>
+    <h2>À quoi ça ressemble pour vrai</h2>
+    <p><em>Les exemples qui suivent sont fictifs — mais chacun est quelque chose qu'un agent connecté à une feuille fait réellement.</em></p>
+    <ul>
+      <li><strong>Le brief de 7 h.</strong> Pendant que le café coule, Maya reçoit un court message : « Dentiste pour Noah à 14 h 30 (pars à 13 h 50). Deux tâches dues aujourd'hui. Un formulaire est en retard de 3 jours — veux-tu que je le déplace ? » Sa liste vit dans une feuille ; son agent vient de la lire.</li>
+      <li><strong>La capture en auto.</strong> En revenant à la maison, elle dicte : « Jeudi, appeler la clinique pour la prise de sang de Noah, rappel le matin même. » La ligne est dans la feuille avant qu'elle soit stationnée — et elle apparaît dans l'appli de son conjoint, parce que c'est la même feuille.</li>
+      <li><strong>Le rendez-vous qui ne s'oublie pas.</strong> Un rendez-vous chez un spécialiste, pris 6 semaines d'avance, devient une ligne avec un rappel 1 semaine avant — le temps de s'organiser, pas la veille au soir.</li>
+      <li><strong>Deux adultes, une liste, zéro chialage.</strong> Son conjoint voit les mêmes tâches dans l'appli. L'agent assigne les nouvelles captures à celui qui a la semaine la plus légère — la feuille est partagée, personne ne tient une copie privée.</li>
+      <li><strong>Le rappel du retard.</strong> Une tâche qui glisse ne disparaît pas. Elle refait surface dans le brief jusqu'à ce qu'elle soit faite, déplacée ou annulée délibérément.</li>
+    </ul>
+    <h2>Les limites, honnêtement</h2>
+    <ul>
+      <li>Ça dépend de l'accès Google Sheets/Drive de ton assistant — ce ne sont pas tous les agents qui l'ont, et la qualité de la configuration varie.</li>
+      <li>Ton agent ne voit que les feuilles que tu connectes. Le reste de ton Drive ne le regarde pas, et tu peux révoquer l'accès en tout temps — les données restent à toi de toute façon.</li>
+      <li>Un agent peut mal comprendre une date dictée ou un nom. Pour ce qui est important, jette un œil à la ligne qu'il a ajoutée — le même conseil que pour la première semaine d'un assistant humain.</li>
+      <li>L'agent suit ta liste ; il ne la remplace pas. Une feuille claire en entrée, un brief clair en sortie.</li>
+    </ul>
+    <h2>Essaie-le</h2>
+    <p>ConsiderTaskDone est gratuite sur le web, pour toujours — tes tâches dans ta feuille Google, prêtes pour toi <em>et</em> pour ton agent.</p>
+    <div class="cta"><p><strong>ConsiderTaskDone</strong> — des tâches partagées qui vivent dans vos propres feuilles Google Sheets, notées à la voix, avec des rappels par agenda et par notification. Gratuit sur le web, conçu au Québec, Canada.</p>
+    <a class="btn" href="https://app.considertaskdone.com">Essayer l'appli web gratuite</a></div>
+    <p><em>Dites-le une fois, tâche réglée.</em></p>
+  </article>
+  </main>
+  <footer><a href="/blog/"><span data-en>← All articles</span><span data-fr>← Tous les articles</span></a> · <span data-en>Made in Québec, Canada</span><span data-fr>Conçu au Québec, Canada</span></footer>
+</div>
+<script>
+  function setLang(l){
+    document.querySelectorAll("[data-en]").forEach(function(e){ e.hidden = (l!=="en"); });
+    document.querySelectorAll("[data-fr]").forEach(function(e){ e.hidden = (l!=="fr"); });
+    document.getElementById("btn-en").classList.toggle("active", l==="en");
+    document.getElementById("btn-fr").classList.toggle("active", l==="fr");
+    document.documentElement.lang = l;
+    try{ localStorage.setItem("ctd-lang", l); }catch(e){}
+  }
+  var saved=null; try{ saved=localStorage.getItem("ctd-lang"); }catch(e){}
+  setLang(saved || ((navigator.language||"en").toLowerCase().indexOf("fr")===0 ? "fr" : "en"));
+  document.getElementById("btn-en").addEventListener("click", function(){ setLang("en"); });
+  document.getElementById("btn-fr").addEventListener("click", function(){ setLang("fr"); });
+</script>
+</body>
+</html>

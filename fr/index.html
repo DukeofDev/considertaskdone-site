@@ -142,6 +142,9 @@
 
   .from-apps { max-width: 800px; margin: 0 auto; text-align: center; color: var(--text-secondary); }
   .from-apps strong { color: var(--text-primary); }
+  .section-sub { text-align: center; color: var(--text-secondary); max-width: 800px; margin: calc(-1 * var(--space-4)) auto var(--space-6); }
+  .section-sub a { color: var(--accent); text-decoration: none; font-weight: 600; }
+  .section-sub a:hover { text-decoration: underline; }
 
   /* Pricing */
   .price { text-align: center; }
@@ -223,6 +226,8 @@
   <section aria-labelledby="titre-atouts">
     <h2 id="titre-atouts" lang-en>Why people like it</h2>
     <h2 lang-fr>Pourquoi on l'aime</h2>
+    <p class="section-sub" lang-en>Made for busy and neurodivergent brains — ADHD, autism. <a href="/neurodivergent/">Learn more</a></p>
+    <p class="section-sub" lang-fr>Pensée pour les cerveaux débordés et neurodivergents — TDAH, autisme. <a href="/neurodivergent/">En savoir plus</a></p>
     <div class="grid grid-features">
       <div class="card card-feature">
         <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 19v3"/></svg></div>
@@ -247,6 +252,18 @@
         <div><h3 lang-en>Works offline</h3><h3 lang-fr>Fonctionne hors ligne</h3>
         <p lang-en>Your tasks are cached on your device; changes made offline sync when the network returns.</p>
         <p lang-fr>Vos tâches sont en cache sur votre appareil ; les changements hors ligne se synchronisent au retour du réseau.</p></div>
+      </div>
+      <div class="card card-feature">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg></div>
+        <div><h3 lang-en>Always in sight</h3><h3 lang-fr>Toujours sous les yeux</h3>
+        <p lang-en>Out of sight really does mean out of mind. The Android home-screen widget keeps today's tasks visible every time you unlock your phone — no app to remember to open.</p>
+        <p lang-fr>Loin des yeux, loin de la tête — pour vrai. Le widget Android garde les tâches du jour visibles chaque fois que vous déverrouillez votre téléphone. Aucune appli à penser d'ouvrir.</p></div>
+      </div>
+      <div class="card card-feature">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg></div>
+        <div><h3 lang-en>Memory outside your head</h3><h3 lang-fr>La mémoire hors de votre tête</h3>
+        <p lang-en>Phone notifications and Google Calendar do the remembering for you, and recurring tasks rebuild the routine automatically — executive function not required.</p>
+        <p lang-fr>Les notifications du téléphone et Google Agenda se souviennent à votre place, et les tâches récurrentes rebâtissent la routine automatiquement — fonctions exécutives non requises.</p></div>
       </div>
     </div>
   </section>
@@ -296,30 +313,6 @@
     <h2 lang-fr>Vous venez de Todoist, Microsoft To Do, Any.do ou TickTick ?</h2>
     <p class="from-apps" lang-en>Those are good apps — but your tasks live on their servers, and sharing or reminders usually mean a subscription. ConsiderTaskDone takes the opposite bet: your tasks stay in <strong>your own Google Drive</strong>, the web version is free and complete, and the Android app is <strong>one payment, once</strong>. If you like the idea of a to-do list you actually own, try it.</p>
     <p class="from-apps" lang-fr>Ce sont de bonnes applis — mais vos tâches vivent sur leurs serveurs, et le partage ou les rappels veulent souvent dire un abonnement. ConsiderTaskDone prend le pari inverse : vos tâches restent dans <strong>votre propre Google Drive</strong>, la version web est gratuite et complète, et l'appli Android est <strong>un seul paiement, une fois</strong>. Si l'idée d'une liste de tâches qui vous appartient vous parle, essayez-la.</p>
-  </section>
-
-  <section aria-labelledby="titre-cerveaux">
-    <h2 id="titre-cerveaux" lang-en>Made for busy and neurodivergent brains — ADHD, autism</h2>
-    <h2 lang-fr>Pensée pour les cerveaux débordés et neurodivergents — TDAH, autisme</h2>
-    <p lang-en>If it isn't captured, it evaporates — so don't write it down, <strong>say it</strong>. ConsiderTaskDone was built to remove every step between "I should…" and "it's on the board", which is exactly where most task managers fail people with ADHD or autism:</p>
-    <p lang-fr>Si ce n'est pas noté, ça s'évapore — alors ne l'écrivez pas, <strong>dites-le</strong>. ConsiderTaskDone a été conçue pour enlever chaque étape entre « il faudrait que… » et « c'est au tableau » — exactement là où la plupart des applis de tâches laissent tomber les personnes avec un TDAH ou un autisme :</p>
-    <div class="grid">
-      <div class="card"><h3 lang-en>🎙️ Capture before it evaporates</h3><h3 lang-fr>🎙️ Noté avant que ça s'évapore</h3>
-        <p lang-en>Dictate the task out loud — date, priority and person are filled in for you. No typing, no sorting, no choosing a project first. The lowest-friction capture of any to-do list app.</p>
-        <p lang-fr>Dictez la tâche à voix haute — la date, la priorité et la personne se remplissent toutes seules. Rien à taper, rien à trier, aucun projet à choisir d'abord. La capture la plus simple qui soit pour une liste de tâches.</p></div>
-      <div class="card"><h3 lang-en>👀 Always in sight</h3><h3 lang-fr>👀 Toujours sous les yeux</h3>
-        <p lang-en>Out of sight really does mean out of mind. The Android home-screen widget keeps today's tasks visible every time you unlock your phone — no app to remember to open.</p>
-        <p lang-fr>Loin des yeux, loin de la tête — pour vrai. Le widget Android garde les tâches du jour visibles chaque fois que vous déverrouillez votre téléphone. Aucune appli à penser d'ouvrir.</p></div>
-      <div class="card"><h3 lang-en>🔔 Memory lives outside your head</h3><h3 lang-fr>🔔 La mémoire vit hors de votre tête</h3>
-        <p lang-en>Phone notifications and Google Calendar do the remembering for you, and recurring tasks rebuild the routine automatically — executive function not required.</p>
-        <p lang-fr>Les notifications du téléphone et Google Agenda se souviennent à votre place, et les tâches récurrentes rebâtissent la routine automatiquement — fonctions exécutives non requises.</p></div>
-      <div class="card"><h3 lang-en>🤝 Shared, without the nagging</h3><h3 lang-fr>🤝 Partagé, sans harcèlement</h3>
-        <p lang-en>Your partner, family or roommates see the same board — nobody has to play reminder police, and asking "did you…?" becomes unnecessary.</p>
-        <p lang-fr>Votre partenaire, votre famille ou vos colocataires voient le même tableau — personne n'a à jouer à la police des rappels, et les « as-tu pensé à… ? » deviennent inutiles.</p></div>
-      <div class="card"><h3 lang-en>🌿 Calm by design</h3><h3 lang-fr>🌿 Calme par conception</h3>
-        <p lang-en>No ads, no streaks, no guilt mechanics, no subscription countdown. A predictable tool that stays the same — and a routine app autistic and ADHD users can actually stick with.</p>
-        <p lang-fr>Aucune pub, aucune série à maintenir, aucune mécanique de culpabilité, aucun compte à rebours d'abonnement. Un outil prévisible qui reste le même — une appli de routines que les personnes autistes ou avec un TDAH peuvent vraiment garder.</p></div>
-    </div>
   </section>
 
   <section aria-labelledby="titre-questions">

@@ -1,20 +1,32 @@
 # ConsiderTaskDone
 
-> Shared task manager for couples, families and small teams. Tasks are dictated by voice, parsed locally on the device (English and French), and stored in the user's own Google Sheets — no separate server, no account to create, no ads, no trackers.
+> Shared family task app that lives in your own Google Sheets. Say a task out loud, it lands in the shared sheet with reminders. Free on the web; Android app is a one-time purchase. No servers, no ads, no trackers — your data never leaves your Google Drive.
 
 ## Key facts
 
-- Web app (free, complete): https://app.considertaskdone.com
-- Android app: free download, 1-month trial, then a one-time unlock (launch price CA$2.99, regular CA$12.99). No subscription.
-- Data: stored in a Google Sheet in the user's own Google Drive; the author keeps no copy.
-- Features: voice dictation with local parsing (date, priority, category, member), sharing via the sheet, native notifications on Android, full offline mode with queued sync, home-screen widget, multi-sheet support with per-sheet calendar colors.
-- Support: considertaskdone@gmail.com (best effort, no guaranteed response time)
-- Privacy policy: https://app.considertaskdone.com/privacy.html
+- Product: ConsiderTaskDone — shared tasks and appointments for families, roommates and small households
+- Slogan: "Say it once, task done." / « Dites-le une fois, tâche réglée. »
+- How it works: the app is a friendly layer over a Google Sheet stored in the user's own Drive; everyone shares the same sheet
+- Features: voice capture with on-device parsing (date, person, priority), Google Calendar reminders, Android home-screen widget, notifications, recurring tasks, private notes
+- Pricing: web app free forever; Android free download with a 30-day full trial, then a one-time unlock of CA$12.99 (no subscription)
+- Privacy: no account on our servers (there are none), no ads, no trackers; data stays in the user's Google Sheets
+- Languages: English and French
+- Made in Québec, Canada, by an independent developer (DukeofDev)
+- Status: Android app in closed testing on Google Play (production release pending Google's 14-day closed-test requirement); web app available now
 
-## How it differs from Todoist, Microsoft To Do, Any.do and TickTick
+## Links
 
-Those apps store tasks on their own servers and typically charge a subscription for sharing features. ConsiderTaskDone stores tasks in the user's own Google Drive, is free on the web, and charges a single one-time payment for the Android app.
+- Website: https://considertaskdone.com
+- French website: https://considertaskdone.com/fr/
+- Web app (free): https://app.considertaskdone.com
+- Blog: https://considertaskdone.com/blog/
+- FAQ: https://considertaskdone.com/faq/
+- About: https://considertaskdone.com/about/
+- Join the Android closed test: https://considertaskdone.com/ClosedTest/
+- Product Hunt: https://www.producthunt.com/products/considertaskdone
+- Indie Hackers: https://www.indiehackers.com/product/considertaskdone
+- GitHub (developer): https://github.com/DukeofDev
 
-## Slogan
+## Who it is for
 
-EN: "Say it once, task done." — FR: "Dites-le une fois, tâche réglée."
+Families and households who want one shared list without a subscription, and who like that their data stays in their own Google account. Designed with neurodivergent households in mind (ADHD/autism friendly: low friction, voice-first, nothing to re-learn).

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Closed testing, week one: the app my wife and son keep correcting — ConsiderTaskDone</title>
+<meta name="description" content="The closed test is under way — 12 testers, 14 days. The toughest feedback came from home: five changes my wife and son asked for, and why every one of them made the app better. Test fermé, semaine 1 : les cinq changements demandés par ma femme et mon fils, et pourquoi chacun a amélioré l'appli.">
+<style>
+  :root{ --bg:#141518; --surface:#1C1F22; --card:#222428; --primary:#7FE4B3; --text:#F5F5F5; --muted:#B9BDC4; }
+  *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.6}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 18px 56px}
+  header{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+  .brand{font-weight:700;color:var(--text);text-decoration:none} .brand span{color:var(--primary)}
+  nav{display:flex;gap:18px} nav a{color:var(--text);text-decoration:none;opacity:.85;font-size:.95rem} nav a:hover{opacity:1;text-decoration:underline}
+  .lang button{background:var(--surface);color:var(--text);border:1px solid #33373c;border-radius:999px;padding:6px 14px;cursor:pointer;font-size:.9rem}
+  .lang button.active{background:var(--primary);color:#10241a;border-color:var(--primary);font-weight:700}
+  h1{font-size:1.9rem;line-height:1.25;margin:26px 0 10px} h2{font-size:1.3rem;margin:30px 0 8px}
+  p, li{color:var(--muted)} p strong, li strong{color:var(--text)}
+  .meta{color:var(--muted);font-size:.9rem;margin-bottom:8px}
+  .card{background:var(--card);border-radius:16px;padding:20px;margin:16px 0;display:block;text-decoration:none}
+  .card h2{margin-top:0;color:var(--text)} .card p{margin-bottom:0}
+  .cta{background:var(--surface);border-left:4px solid var(--primary);border-radius:8px;padding:14px 18px;margin:30px 0}
+  .btn{display:inline-block;background:var(--primary);color:#10241a;font-weight:700;text-decoration:none;padding:11px 18px;border-radius:12px;margin-top:8px}
+  .prompt{background:var(--surface);border:1px solid #33373c;border-radius:12px;padding:14px 18px;margin:12px 0;font-size:.95rem}
+  .prompt p{margin:6px 0;color:var(--text)}
+  footer{margin-top:44px;color:var(--muted);font-size:.9rem}
+  a{color:var(--primary)} [hidden]{display:none !important}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Closed testing, week one: the app my wife and son keep correcting","author":{"@type":"Organization","name":"ConsiderTaskDone"},"datePublished":"2026-12-16","inLanguage":["en","fr"]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="/">Consider<span>Task</span>Done</a>
+    <nav><a href="/"><span data-en>Home</span><span data-fr>Accueil</span></a><a href="/blog/"><span data-en>Blog</span><span data-fr>Blogue</span></a><a href="/ClosedTest/"><span data-en>Become a tester</span><span data-fr>Devenir testeur</span></a></nav>
+    <div class="lang"><button id="btn-en" type="button">EN</button> <button id="btn-fr" type="button">FR</button></div>
+  </header>
+  <main>
+  <article data-en>
+    <h1>Closed testing, week one: the app my wife and son keep correcting</h1>
+    <p class="meta">December 16, 2026 · Build in public</p>
+    <p>ConsiderTaskDone started as our family's Google Sheet. It's now an app, and this week it entered Google Play's closed test: 12 testers, 14 days — the step Google requires before a production release.</p>
+    <p>The toughest testers, though, aren't strangers. They're my wife and my son.</p>
+    <p>They use the app for real family life, and real use is merciless. Within days, their feedback turned into a list of changes — and honestly, every single one made the app better:</p>
+    <h2>"Why can I check off a task that isn't mine?"</h2>
+    <p>Fair point. Now, only the person a task is assigned to can complete it. If a task is unassigned, anyone can pick it up — and checking it off puts your name on it automatically. No more well-meaning taps that close someone else's task.</p>
+    <h2>"The widget shows me everybody's stuff."</h2>
+    <p>Also fair. The home-screen widget now shows only your tasks, the unassigned ones, and appointments. What's not yours stays out of your face.</p>
+    <h2>"Not everything is a task."</h2>
+    <p>Some things are just information you don't want to lose — no deadline, no checkbox. So the app is getting private notes: dated, searchable, kept in your own Drive, visible only to you.</p>
+    <h2>"The dictation guessed wrong and saved it."</h2>
+    <p>Voice input now reads back what it understood and asks for confirmation before saving anything uncertain. Guessing silently is how tasks end up assigned to the wrong person on the wrong day.</p>
+    <h2>"Can I change the font?"</h2>
+    <p>My wife asked, so it's coming: a small set of free fonts, hosted by us — no external calls, no trackers, like everything else in the app.</p>
+    <p>None of this was in a product roadmap. It came from a family actually living with the thing, at the kitchen table, on real days. That's the whole point of building in public and testing small before launching big: the corrections arrive while they're still cheap, from the people the app is actually for.</p>
+    <p>We'll finish the 14 days, fix what the testers find, and then head to production. If you'd like to try the app in the meantime, the web version is free — your lists live in your own Google Sheets, in your own Google Drive.</p>
+    <h2>Try it</h2>
+    <div class="cta"><p><strong>ConsiderTaskDone</strong> — shared tasks that live in your own Google Sheets, captured by voice, with calendar and notification reminders. Free on the web, made in Québec, Canada.</p>
+    <a class="btn" href="https://app.considertaskdone.com">Try the free web app</a></div>
+    <p><em>Say it once, task done.</em></p>
+  </article>
+  <article data-fr>
+    <h1>Test fermé, semaine 1 : l'appli que ma femme et mon fils corrigent</h1>
+    <p class="meta">16 décembre 2026 · Construction en public</p>
+    <p>ConsiderTaskDone a commencé comme la feuille Google de notre famille. C'est maintenant une application, et cette semaine, elle est entrée en test fermé sur Google Play : 12 testeurs, 14 jours — l'étape que Google exige avant une mise en production.</p>
+    <p>Les testeurs les plus exigeants, par contre, ne sont pas des étrangers. Ce sont ma femme et mon fils.</p>
+    <p>Ils utilisent l'appli dans la vraie vie de famille, et l'usage réel ne pardonne pas. En quelques jours, leurs retours sont devenus une liste de changements — et honnêtement, chacun d'eux a amélioré l'appli :</p>
+    <h2>« Pourquoi je peux cocher une tâche qui n'est pas à moi? »</h2>
+    <p>Bonne question. Maintenant, seule la personne à qui une tâche est assignée peut la terminer. Si une tâche n'est assignée à personne, n'importe qui peut la prendre — et la cocher y met automatiquement son nom. Fini, les coches bien intentionnées qui ferment la tâche d'un autre.</p>
+    <h2>« Le widget me montre les affaires de tout le monde. »</h2>
+    <p>Vrai aussi. Le widget d'accueil n'affiche maintenant que tes tâches, celles qui ne sont assignées à personne, et les rendez-vous. Ce qui n'est pas à toi ne te saute plus au visage.</p>
+    <h2>« Tout n'est pas une tâche. »</h2>
+    <p>Certaines choses sont juste une information à ne pas perdre — pas d'échéance, pas de case à cocher. L'appli reçoit donc des notes privées : datées, cherchables, gardées dans ton propre Drive, visibles par toi seulement.</p>
+    <h2>« La dictée a mal compris et elle l'a enregistré. »</h2>
+    <p>La saisie vocale répète maintenant ce qu'elle a compris et demande confirmation avant d'enregistrer quoi que ce soit d'incertain. Deviner en silence, c'est comme ça qu'une tâche se retrouve assignée à la mauvaise personne, le mauvais jour.</p>
+    <h2>« Je peux changer la police? »</h2>
+    <p>Ma femme l'a demandé, alors ça s'en vient : un petit choix de polices libres, hébergées par nous — aucun appel externe, aucun traqueur, comme tout le reste de l'appli.</p>
+    <p>Rien de tout ça n'était dans un plan de produit. Ça vient d'une famille qui vit avec l'outil, à la table de cuisine, dans de vraies journées. C'est exactement l'intérêt de construire en public et de tester petit avant de lancer grand : les corrections arrivent pendant qu'elles coûtent encore peu cher, de la part des gens pour qui l'appli existe.</p>
+    <p>On va terminer les 14 jours, corriger ce que les testeurs trouvent, puis aller en production. Si tu veux essayer l'appli entre-temps, la version web est gratuite — tes listes vivent dans tes propres feuilles Google, dans ton propre Google Drive.</p>
+    <h2>Essaie-le</h2>
+    <div class="cta"><p><strong>ConsiderTaskDone</strong> — des tâches partagées qui vivent dans vos propres feuilles Google Sheets, notées à la voix, avec des rappels par agenda et par notification. Gratuit sur le web, conçu au Québec, Canada.</p>
+    <a class="btn" href="https://app.considertaskdone.com">Essayer l'appli web gratuite</a></div>
+    <p><em>Dites-le une fois, tâche réglée.</em></p>
+  </article>
+  </main>
+  <footer><a href="/blog/"><span data-en>← All articles</span><span data-fr>← Tous les articles</span></a> · <span data-en>Made in Québec, Canada</span><span data-fr>Conçu au Québec, Canada</span></footer>
+</div>
+<script>
+  function setLang(l){
+    document.querySelectorAll("[data-en]").forEach(function(e){ e.hidden = (l!=="en"); });
+    document.querySelectorAll("[data-fr]").forEach(function(e){ e.hidden = (l!=="fr"); });
+    document.getElementById("btn-en").classList.toggle("active", l==="en");
+    document.getElementById("btn-fr").classList.toggle("active", l==="fr");
+    document.documentElement.lang = l;
+    try{ localStorage.setItem("ctd-lang", l); }catch(e){}
+  }
+  var saved=null; try{ saved=localStorage.getItem("ctd-lang"); }catch(e){}
+  setLang(saved || ((navigator.language||"en").toLowerCase().indexOf("fr")===0 ? "fr" : "en"));
+  document.getElementById("btn-en").addEventListener("click", function(){ setLang("en"); });
+  document.getElementById("btn-fr").addEventListener("click", function(){ setLang("fr"); });
+</script>
+</body>
+</html>

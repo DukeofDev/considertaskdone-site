@@ -70,6 +70,7 @@
   .wrap { max-width: var(--container-max); margin: 0 auto; padding: 0 20px; }
   @media (min-width: 600px) { .wrap { padding: 0 32px; } }
   a { transition: color var(--transition-fast); }
+  .sub a { color: var(--accent); }
   :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
   .skip { position: absolute; left: -9999px; top: 0; background: var(--accent); color: #141518; padding: var(--space-3) var(--space-4); border-radius: 0 0 var(--radius-md) 0; font-weight: 600; z-index: 10; text-decoration: none; }
   .skip:focus { left: 0; }
@@ -208,8 +209,8 @@
         <h1>ConsiderTaskDone</h1>
         <p class="slogan" lang-en>Say it once, task done.</p>
         <p class="slogan" lang-fr>Dites-le une fois, tâche réglée.</p>
-        <p class="sub" lang-en>Shared tasks for couples, families and small teams — stored in your own Google Sheets. Dictate a task, the app fills in the date, priority, category and member for you.</p>
-        <p class="sub" lang-fr>Des tâches partagées pour les couples, les familles et les petites équipes — dans vos propres feuilles Google Sheets. Dictez une tâche, l'appli remplit la date, la priorité, la catégorie et le membre pour vous.</p>
+        <p class="sub" lang-en>A <a href="/familles/">shared task list app</a> for couples, families and small teams — stored in your own Google Sheets. Dictate a task, the app fills in the date, priority, category and member for you.</p>
+        <p class="sub" lang-fr>Une <a href="/familles/">liste de tâches partagée</a> pour les couples, les familles et les petites équipes — dans vos propres feuilles Google Sheets. Dictez une tâche, l'appli remplit la date, la priorité, la catégorie et le membre pour vous.</p>
         <div class="cta">
           <a class="btn btn-main" href="https://app.considertaskdone.com"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20"/></svg><span lang-en>Open the free web app</span><span lang-fr>Ouvrir l'appli web gratuite</span></a>
           <a class="btn btn-ghost" href="#android"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="8" width="10" height="11" rx="2"/><path d="M10 8V5M14 8V5M4 13v3M20 13v3M10 13h.01M14 13h.01"/></svg><span><span lang-en>Android app</span><span lang-fr>Appli Android</span><span class="sub2" lang-en>coming soon</span><span class="sub2" lang-fr>bientôt</span></span></a>

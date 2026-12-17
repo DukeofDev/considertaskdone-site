@@ -32,11 +32,102 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "Is there a task app that stores my tasks in Google Sheets?", "acceptedAnswer": { "@type": "Answer", "text": "Yes — ConsiderTaskDone stores your tasks in a Google Sheet in your own Google Drive. There is no separate server and no account to create: your data stays in your Google account." } },
-    { "@type": "Question", "name": "What is a good shared task app for couples and families?", "acceptedAnswer": { "@type": "Answer", "text": "ConsiderTaskDone is built for couples, families and small teams: share one sheet and everyone sees the same tasks. You can dictate tasks by voice and the app fills in the date, priority, category and member automatically." } },
-    { "@type": "Question", "name": "How is ConsiderTaskDone different from Todoist, Microsoft To Do, Any.do or TickTick?", "acceptedAnswer": { "@type": "Answer", "text": "Those apps store your tasks on their own servers and most charge a subscription for sharing and reminders. ConsiderTaskDone stores tasks in your own Google Sheets, is free on the web, and the Android app is a single one-time payment — no subscription." } },
-    { "@type": "Question", "name": "Does ConsiderTaskDone work offline?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Tasks are cached on your device and changes made offline are queued and synced to your sheet when the network returns." } },
-    { "@type": "Question", "name": "Existe-t-il une application de tâches qui range mes tâches dans Google Sheets ?", "acceptedAnswer": { "@type": "Answer", "text": "Oui — ConsiderTaskDone range vos tâches dans une feuille Google Sheets de votre propre Google Drive. Aucun serveur séparé, aucun compte à créer : vos données restent dans votre compte Google." } }
+    {
+      "@type": "Question",
+      "name": "Où sont rangées mes tâches ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dans une feuille Google Sheets de votre propre Google Drive. Il n'y a aucun serveur ConsiderTaskDone et aucun compte séparé à créer : l'appli est une interface conviviale par-dessus un tableur qui vous appartient. Vous pouvez ouvrir, exporter ou copier cette feuille en tout temps — et si vous cessez d'utiliser l'appli, votre liste est toujours là, lisible telle quelle."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "C'est vraiment gratuit sur le web ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui — gratuit et complet, pas une démo réduite. La version web comprend le partage, la dictée vocale, les rappels et les tâches récurrentes. L'appli Android ajoute du confort par-dessus (connexion persistante, notifications natives, mode hors ligne complet) pour un paiement unique, mais rien sur le web n'est verrouillé derrière ce paiement."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Combien coûte l'appli Android ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "L'appli Android se télécharge gratuitement, avec un essai gratuit de 30 jours. Après l'essai, un seul déblocage unique de 12,99 $ CA, via la facturation Google Play, la garde entièrement ouverte — aucun abonnement, aucun frais mensuel, aucun palier premium. Et si vous préférez ne rien payer, la version web reste gratuite et fonctionne avec la même feuille."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "L'appli Android est-elle disponible maintenant ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Elle est présentement en test fermé sur Google Play — l'étape que Google exige des nouveaux développeurs avant une sortie publique. Des testeurs l'utilisent en ce moment dans leur vraie vie de famille. La version web, elle, est disponible dès aujourd'hui, gratuitement, sur n'importe quel appareil, avec la même feuille Google Sheets que l'appli utilisera."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quelles langues ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Français et anglais, au complet — l'interface, les slogans et l'analyse de la dictée vocale. Dictez une tâche dans l'une ou l'autre langue et l'appli remplit la date, la priorité, la catégorie et la personne. Les deux langues peuvent même se mélanger dans un même foyer : chaque membre utilise l'appli dans sa langue, sur la même feuille partagée."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Une appli de tâches sans abonnement ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Exactement. La plupart des gestionnaires de tâches vous louent votre propre liste au mois, et mettent le partage ou les rappels derrière un mur payant. ConsiderTaskDone est gratuit sur le web, et l'appli Android est un seul paiement unique — aucun frais mensuel, aucun palier premium, aucune pub, et aucune fonction retenue en otage jusqu'à ce que vous passiez à la caisse."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Comment fonctionne le partage ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Vous partagez une seule feuille Google Sheets avec les gens de votre foyer ou de votre équipe. Chaque personne se connecte avec son propre compte Google — aucun mot de passe familial partagé — et tout le monde voit les mêmes tâches, codées par couleur selon le tableau. Assignez une tâche à quelqu'un et elle apparaît sur sa liste, avec des rappels qui viennent du système, pas de vous."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Simple et rapide — pas un autre outil de projet ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Pas de tableaux dans des tableaux, pas 40 réglages, aucune méthode à apprendre. Dictez ou écrivez une tâche, et la date, la priorité et la personne se remplissent toutes seules. Corvées de la maison, courses de famille, échéances d'école, rappels d'équipe — notés en quelques secondes, partagés aussitôt, cochés aussi vite."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Ça fonctionne hors ligne ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Les tâches sont enregistrées sur votre appareil et envoyées automatiquement au retour du réseau — au chalet, au sous-sol, en avion, partout. Les changements faits hors ligne sont mis en file et synchronisés vers votre feuille dès que la connexion revient : une connexion faible ne perd jamais une tâche."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Ça fonctionne sur iPhone ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui — l'appli web fonctionne dans Safari sur iPhone. Touchez Partager, puis « Ajouter à l'écran d'accueil », et elle se comporte comme une appli, avec la même feuille partagée que tout le monde. Il vous faut un compte Google gratuit, puisque vos tâches vivent dans vos propres feuilles Google Sheets."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ConsiderTaskDone convient-il aux foyers TDAH ou autistes ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Il a été conçu par un foyer comme ça. ConsiderTaskDone est bâti au Québec par un foyer neurodivergent, pour les cerveaux débordés et neurodivergents — TDAH et autisme inclus. La dictée vocale pour noter une pensée avant qu'elle s'évapore, un widget d'écran d'accueil qui garde la liste visible, des rappels qui ne dépendent pas de votre mémoire, et ni séries ni culpabilité quand une journée déraille."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Voyez-vous mes données ? Y a-t-il des pubs ou des traqueurs ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non. Vos tâches vivent dans votre propre Google Drive, pas sur nos serveurs — il n'y a rien à vendre, à exploiter ou à fuiter. L'appli et le site web n'ont aucune pub et aucun traqueur, et l'appli Android ne partage aucune donnée avec des tiers."
+      }
+    }
   ]
 }
 </script>
@@ -126,19 +217,29 @@
     <h1 class="page-title" id="titre-faq">Questions fréquentes</h1>
     <div class="grid grid-questions">
       <div class="card"><h2>Où sont rangées mes tâches ?</h2>
-        <p>Dans une feuille Google Sheets de votre propre Google Drive. Aucun serveur séparé, aucun compte à créer.</p></div>
+        <p>Dans une feuille Google Sheets de votre propre Google Drive. Il n'y a aucun serveur ConsiderTaskDone et aucun compte séparé à créer : l'appli est une interface conviviale par-dessus un tableur qui vous appartient. Vous pouvez ouvrir, exporter ou copier cette feuille en tout temps — et si vous cessez d'utiliser l'appli, votre liste est toujours là, lisible telle quelle.</p></div>
       <div class="card"><h2>C'est vraiment gratuit sur le web ?</h2>
-        <p>Oui — gratuit et complet. L'appli Android ajoute le confort (connexion persistante, notifications natives, hors ligne complet) pour un paiement unique.</p></div>
+        <p>Oui — gratuit et complet, pas une démo réduite. La version web comprend le partage, la dictée vocale, les rappels et les tâches récurrentes. L'appli Android ajoute du confort par-dessus (connexion persistante, notifications natives, mode hors ligne complet) pour un paiement unique, mais rien sur le web n'est verrouillé derrière ce paiement.</p></div>
+      <div class="card"><h2>Combien coûte l'appli Android ?</h2>
+        <p>L'appli Android se télécharge gratuitement, avec un essai gratuit de 30 jours. Après l'essai, un seul déblocage unique de 12,99 $ CA, via la facturation Google Play, la garde entièrement ouverte — aucun abonnement, aucun frais mensuel, aucun palier premium. Et si vous préférez ne rien payer, la version web reste gratuite et fonctionne avec la même feuille.</p></div>
+      <div class="card"><h2>L'appli Android est-elle disponible maintenant ?</h2>
+        <p>Elle est présentement en test fermé sur Google Play — l'étape que Google exige des nouveaux développeurs avant une sortie publique. Des testeurs l'utilisent en ce moment dans leur vraie vie de famille. La version web, elle, est disponible dès aujourd'hui, gratuitement, sur n'importe quel appareil, avec la même feuille Google Sheets que l'appli utilisera.</p></div>
       <div class="card"><h2>Quelles langues ?</h2>
-        <p>Français et anglais, au complet — l'interface comme l'analyse de la dictée.</p></div>
+        <p>Français et anglais, au complet — l'interface, les slogans et l'analyse de la dictée vocale. Dictez une tâche dans l'une ou l'autre langue et l'appli remplit la date, la priorité, la catégorie et la personne. Les deux langues peuvent même se mélanger dans un même foyer : chaque membre utilise l'appli dans sa langue, sur la même feuille partagée.</p></div>
       <div class="card"><h2>Une appli de tâches sans abonnement ?</h2>
-        <p>Exactement. La plupart des gestionnaires de tâches vous louent votre propre liste au mois. ConsiderTaskDone est gratuit sur le web, et l'appli Android est un seul paiement unique — aucun frais mensuel, aucun palier premium, aucune pub.</p></div>
+        <p>Exactement. La plupart des gestionnaires de tâches vous louent votre propre liste au mois, et mettent le partage ou les rappels derrière un mur payant. ConsiderTaskDone est gratuit sur le web, et l'appli Android est un seul paiement unique — aucun frais mensuel, aucun palier premium, aucune pub, et aucune fonction retenue en otage jusqu'à ce que vous passiez à la caisse.</p></div>
+      <div class="card"><h2>Comment fonctionne le partage ?</h2>
+        <p>Vous partagez une seule feuille Google Sheets avec les gens de votre foyer ou de votre équipe. Chaque personne se connecte avec son propre compte Google — aucun mot de passe familial partagé — et tout le monde voit les mêmes tâches, codées par couleur selon le tableau. Assignez une tâche à quelqu'un et elle apparaît sur sa liste, avec des rappels qui viennent du système, pas de vous.</p></div>
       <div class="card"><h2>Simple et rapide — pas un autre outil de projet ?</h2>
-        <p>Oui. Pas de tableaux dans des tableaux ni 40 réglages : dictez ou écrivez une tâche, et la date, la priorité et la personne se remplissent toutes seules. Corvées de la maison, courses de famille, rappels d'équipe — notés en quelques secondes, partagés aussitôt.</p></div>
+        <p>Oui. Pas de tableaux dans des tableaux, pas 40 réglages, aucune méthode à apprendre. Dictez ou écrivez une tâche, et la date, la priorité et la personne se remplissent toutes seules. Corvées de la maison, courses de famille, échéances d'école, rappels d'équipe — notés en quelques secondes, partagés aussitôt, cochés aussi vite.</p></div>
       <div class="card"><h2>Ça fonctionne hors ligne ?</h2>
-        <p>Oui. Les tâches sont enregistrées sur votre appareil et envoyées automatiquement au retour du réseau — au chalet, au sous-sol, partout.</p></div>
+        <p>Oui. Les tâches sont enregistrées sur votre appareil et envoyées automatiquement au retour du réseau — au chalet, au sous-sol, en avion, partout. Les changements faits hors ligne sont mis en file et synchronisés vers votre feuille dès que la connexion revient : une connexion faible ne perd jamais une tâche.</p></div>
       <div class="card"><h2>Ça fonctionne sur iPhone ?</h2>
-        <p>Oui — l'appli web fonctionne dans Safari. Touchez Partager, puis « Ajouter à l'écran d'accueil », et elle se comporte comme une appli. Il vous faut un compte Google gratuit, puisque vos tâches vivent dans vos propres feuilles Google Sheets.</p></div>
+        <p>Oui — l'appli web fonctionne dans Safari sur iPhone. Touchez Partager, puis « Ajouter à l'écran d'accueil », et elle se comporte comme une appli, avec la même feuille partagée que tout le monde. Il vous faut un compte Google gratuit, puisque vos tâches vivent dans vos propres feuilles Google Sheets.</p></div>
+      <div class="card"><h2>ConsiderTaskDone convient-il aux foyers TDAH ou autistes ?</h2>
+        <p>Il a été conçu par un foyer comme ça. ConsiderTaskDone est bâti au Québec par un foyer neurodivergent, pour les cerveaux débordés et neurodivergents — TDAH et autisme inclus. La dictée vocale pour noter une pensée avant qu'elle s'évapore, un widget d'écran d'accueil qui garde la liste visible, des rappels qui ne dépendent pas de votre mémoire, et ni séries ni culpabilité quand une journée déraille.</p></div>
+      <div class="card"><h2>Voyez-vous mes données ? Y a-t-il des pubs ou des traqueurs ?</h2>
+        <p>Non. Vos tâches vivent dans votre propre Google Drive, pas sur nos serveurs — il n'y a rien à vendre, à exploiter ou à fuiter. L'appli et le site web n'ont aucune pub et aucun traqueur, et l'appli Android ne partage aucune donnée avec des tiers.</p></div>
     </div>
   </section>
 </div>

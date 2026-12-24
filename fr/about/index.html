@@ -66,6 +66,10 @@
   header nav a:hover { opacity: 1; text-decoration: underline; }
   .lang { background: none; border: 1px solid var(--border); color: var(--text-primary); border-radius: var(--radius-pill); padding: var(--space-2) var(--space-4); cursor: pointer; font-size: 14px; min-height: var(--touch-target); font-family: inherit; transition: border-color var(--transition-fast), color var(--transition-fast); display: inline-flex; align-items: center; text-decoration: none; }
   .lang:hover { border-color: var(--accent); color: var(--accent); }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2); min-height: 52px; padding: var(--space-3) var(--space-5); border-radius: var(--radius-pill); font-weight: 600; font-size: 16px; text-decoration: none; transition: background var(--transition-fast), border-color var(--transition-fast), color var(--transition-fast); }
+  .btn svg { flex: none; }
+  .btn-main { background: var(--accent); color: #141518; }
+  .btn-main:hover { background: var(--accent-hover); }
 
   /* Sections */
   section { padding: 40px 0; }
@@ -131,6 +135,7 @@
       </ul>
       <p>Des questions ou des commentaires? Écrivez-nous : <a href="mailto:considertaskdone@gmail.com">considertaskdone@gmail.com</a></p>
     </div>
+    <p style="text-align:center;margin-top:32px"><a class="btn btn-main" href="https://app.considertaskdone.com"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20"/></svg>Ouvrir l'appli web gratuite</a></p>
   </section>
 </div>
 </main>

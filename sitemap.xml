@@ -86,4 +86,10 @@
     <priority>0.6</priority>
   </url>
   <url><loc>https://considertaskdone.com/blog/test-ferme/</loc></url>
+  <url>
+    <loc>https://considertaskdone.com/blog/resolutions-mental-load/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>
